@@ -63374,5 +63374,34 @@ module.exports = [
             "sourceUrl": "https://github.com/ip-please/ip-please.github.io/blob/main/README.en.md#credits-and-license",
             "checkedDate": "2026-10-22"
         }
+    },
+    {
+        "id": 3068,
+        "slug": "hiddeno",
+        "name": "HiddenO",
+        "category": "puzzle",
+        "tagline": "Pick O or X, then guess how many friends picked O.",
+        "about": "HiddenO is a browser party game from Foreducator for 3–12 friends. In a round, a yes-or-no prompt such as whether you would swap seats to sit by the window asks for two decisions: what you would do, and what you think the group will do. The reveal shows how many chose yes without displaying each person's vote directly to the others. The basic game is free and supports English and Korean; the host signs in to use member-only secret themes.",
+        "howToPlay": "Create a room and send the invite link to your friends. Use a mouse or touch to choose O (yes) or X (no), then guess how many picked O, including yourself. If you want to see the flow before your group arrives, try the practice room with bots.",
+        "keyFeatures": [
+            "Live rooms for 3–12 people",
+            "Separate personal vote and group prediction",
+            "Browser play without signup for the basic game",
+            "English and Korean interface and prompts"
+        ],
+        "screenshots": [],
+        "sourceName": "Foreducator",
+        "sourceUrl": "https://www.hiddeno.com/en",
+        "licence": "NOASSERTION",
+        "licenceStatus": "noassertion",
+        "sourceKey": "url:hiddeno.com/",
+        "tags": [
+            "text-based",
+            "multiplayer",
+            "minimal"
+        ],
+        "addedDate": "2026-12-08",
+        "releaseDate": "unknown",
+        "featured": false
     }
 ];
