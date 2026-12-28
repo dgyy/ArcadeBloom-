@@ -94,6 +94,9 @@ body_class: home-page
             <a href="/new/">All new games <span aria-hidden="true">→</span></a>
         </div>
         <div class="home-grid">{% for game in homepage.latest %}{{ tile(game, site.categories) }}{% endfor %}</div>
+        {% if editorialCollections.length %}
+        <p class="home-source-note">From the editors <a href="/collection/{{ editorialCollections[0].slug }}/">{{ editorialCollections[0].title }} →</a></p>
+        {% endif %}
     </section>
 
     {% if homepage.ai.length %}

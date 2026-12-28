@@ -8,8 +8,34 @@
 'use strict';
 
 const { test, expect } = require('@playwright/test');
+const fs = require('fs');
+const path = require('path');
+const editorialCollections = require('../src/_data/editorialCollections.js');
 const { validateCollectionList, KEYWORD_TITLE, MIN_GAMES, MAX_GAMES } =
     require('../scripts/validate-collections.js');
+
+test('editorial collections reach the homepage, sitemap, feed and game pages', () => {
+    const built = (file) => fs.readFileSync(path.resolve(__dirname, '../dist', file), 'utf8');
+    const sitemap = built('sitemap.xml');
+    const feed = built('feed.xml');
+    if (editorialCollections.length) {
+        expect(built('index.html')).toContain(`href="/collection/${editorialCollections[0].slug}/"`);
+    }
+    for (const collection of editorialCollections) {
+        const html = built(`collection/${collection.slug}/index.html`);
+        expect(html).toContain(`rel="canonical" href="${collection.canonicalUrl}"`);
+        expect(sitemap).toContain(`<loc>${collection.canonicalUrl}</loc>`);
+        expect(feed).toContain(`<link>${collection.canonicalUrl}</link>`);
+        const guideLink = `href="/collection/${collection.slug}/"`;
+        if (collection.category) {
+            expect(built(`category/${collection.category}/index.html`)).toContain(guideLink);
+        }
+        for (const slug of collection.games) {
+            expect(html).toContain(`href="/game/${slug}/"`);
+            expect(built(`game/${slug}/index.html`)).toContain(guideLink);
+        }
+    }
+});
 
 // Synthetic catalogue: 12 games, all eligible.
 const gamesList = Array.from({ length: 12 }, (_, i) => ({

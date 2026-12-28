@@ -14,7 +14,7 @@
 // =============================================================================
 'use strict';
 
-const collections = require('../src/_data/collections.js');
+const collections = require('../src/_data/editorialCollections.js');
 const games = require('../src/_data/games.js');
 const { createDirectoryPolicy } = require('./lib/directory-policy.js');
 

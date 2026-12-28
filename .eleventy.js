@@ -16,8 +16,8 @@ module.exports = function (eleventyConfig) {
     // ---- Conditional ignore: collection template --------------------------
     // When no Collections are published yet, skip collection.njk so Eleventy
     // does not render an empty-pagination page. Re-enabled automatically once
-    // src/_data/collections.js has >=1 entry (issue #17).
-    const collectionsData = require('./src/_data/collections.js');
+    // src/_data/editorialCollections.js has >=1 entry (issue #17).
+    const collectionsData = require('./src/_data/editorialCollections.js');
     if (!Array.isArray(collectionsData) || collectionsData.length === 0) {
         eleventyConfig.ignores.add('src/collection.njk');
     }

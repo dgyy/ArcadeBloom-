@@ -20,7 +20,7 @@ eleventyExcludeFromCollections: true
   {% if game | hostedPath %}<url><loc>{{ site.url }}{{ game | hostedPath }}</loc></url>{% endif %}
   {% endif %}
 {% endfor %}
-{% for collection in collections %}
+{% for collection in editorialCollections %}
   <url><loc>{{ site.url }}/collection/{{ collection.slug }}/</loc></url>
 {% endfor %}
 {% if (games | aiGames | indexableGames | length) >= site.minGamesPerTag %}

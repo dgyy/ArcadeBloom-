@@ -187,6 +187,9 @@ eleventyComputed:
         </p>
     </section>
 
+    {% for guide in editorialCollections | whereIncludes('games', game.slug) %}
+    <p class="mb-6">In this collection <a href="/collection/{{ guide.slug }}/" class="link-inline">{{ guide.title }} →</a></p>
+    {% endfor %}
     {% if related.length %}
     <section>
         <div class="flex flex-wrap items-end justify-between gap-3 mb-4">
