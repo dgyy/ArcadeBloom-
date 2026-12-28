@@ -21,7 +21,7 @@ eleventyExcludeFromCollections: true
     </item>
   {% endif %}
 {% endfor %}
-{% for collection in collections %}
+{% for collection in editorialCollections %}
     <item>
       <title>{{ collection.title }} — Collection</title>
       <link>{{ site.url }}/collection/{{ collection.slug }}/</link>

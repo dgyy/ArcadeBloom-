@@ -32,6 +32,9 @@ eleventyComputed:
             <span class="badge">{{ p.totalGames }}</span>
         </div>
         <p class="text-lg text-white/70 mt-4 max-w-3xl">{{ cat.intro }}</p>
+        {% for guide in editorialCollections | whereEq('category', cat.slug) %}
+        <p class="mt-4"><a href="/collection/{{ guide.slug }}/" class="link-inline">{{ guide.title }} →</a></p>
+        {% endfor %}
     </header>
 
 

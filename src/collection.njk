@@ -1,11 +1,11 @@
 ---
 pagination:
-    data: collections
+    data: editorialCollections
     size: 1
     alias: collection
 permalink: "/collection/{{ collection.slug }}/"
 eleventyComputed:
-    title: "{{ collection.title }} — ArcadeBloom Collection"
+    title: "{{ collection.title }}"
     description: "{{ collection.thesis }}"
     robots: "index, follow"
 ---
@@ -70,11 +70,12 @@ eleventyComputed:
                         <h3 class="text-lg font-bold">
                             <a href="/game/{{ g.slug }}/" class="hover:text-bloom transition-colors">{{ g.name }}</a>
                         </h3>
-                        <p class="text-sm text-paper-45">{{ g.sourceName }} · {{ g.licence }}</p>
+                        <p class="text-sm text-white/60">{{ g.sourceName }} · Licence: {{ g.licence | licenceLabel }}</p>
                     </div>
-                    <span class="cat-{{ g.category }} eyebrow whitespace-nowrap">{% set cat = site.categories | findCat(g.category) %}{{ cat.name }}</span>
+                    <span class="cat-{{ g.category }} eyebrow hidden sm:inline whitespace-nowrap">{% set cat = site.categories | findCat(g.category) %}{{ cat.name }}</span>
                 </div>
                 <p class="text-white/80 text-sm leading-relaxed">{{ comparison }}</p>
+                <a href="/game/{{ g.slug }}/" class="inline-block mt-3 text-bloom hover:underline">How to play {{ g.name }} →</a>
             </article>
             {% endif %}
             {% endfor %}

@@ -52,7 +52,7 @@ module.exports = {
             name: 'Racing & Sports',
             blurb: 'Speed, competition and athletic sim.',
             intro:
-                'Racing and sports games on the web tend to be lean and arcade-leaning rather than full simulations — quick to pick up, easy to drop. We keep racing and sports together because the browser catalog of each is small; splitting them would just create two thin pages. When the volume grows enough to justify it, this category will split into two.',
+                'Take a Formula car around Las Vegas, thread a snow tube through a line of gates or try a basketball shot with a single attempt. For a head-to-head race, look for multiplayer games. For a quieter challenge, pick a timed lap and see how much you can shave off your last run.',
         },
         {
             slug: 'simulation',

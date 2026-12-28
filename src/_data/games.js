@@ -63374,5 +63374,6 @@ module.exports = [
             "sourceUrl": "https://github.com/ip-please/ip-please.github.io/blob/main/README.en.md#credits-and-license",
             "checkedDate": "2026-10-22"
         }
-    }
+    },
+    ...require('./december-web-games'),
 ];
