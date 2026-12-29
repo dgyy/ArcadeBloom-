@@ -114,6 +114,28 @@ test('legacy Pages Functions return a real 410 response', async () => {
     }
 });
 
+test('sitemap dates reflect verified game edits only', () => {
+    const sitemap = fs.readFileSync(path.resolve(__dirname, '../dist/sitemap.xml'), 'utf8');
+    const entries = sitemap.match(/<url>[\s\S]*?<\/url>/g);
+    const verified = require('../src/_data/gameLastmod');
+    const dated = entries.filter(entry => entry.includes('/game/') && entry.includes('<lastmod>'));
+    expect(dated.length).toBeGreaterThan(0);
+    const published = {};
+    for (const entry of dated) {
+        const slug = entry.match(/\/game\/([^/]+)\/<\/loc>/)?.[1];
+        const game = games.find(item => item.slug === slug);
+        expect(game, entry).toBeDefined();
+        const date = entry.match(/<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/)?.[1];
+        expect(date, entry).toBeDefined();
+        expect(new Date(date).toISOString().slice(0, 10)).toBe(date);
+        expect(date >= game.addedDate, entry).toBe(true);
+        published[slug] = date;
+    }
+    expect(published).toEqual(Object.fromEntries(games
+        .filter(game => isIndexable(game.sourceKey) && verified[game.slug])
+        .map(game => [game.slug, verified[game.slug]])));
+});
+
 test('sitemap omits ignored priority and change frequency hints', () => {
     const sitemap = fs.readFileSync(path.resolve(__dirname, '../dist/sitemap.xml'), 'utf8');
     expect(sitemap).not.toContain('<priority>');
