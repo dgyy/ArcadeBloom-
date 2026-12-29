@@ -22,31 +22,8 @@ eleventyComputed:
 {% endblock %}
 
 {% block content %}
-<div class="max-w-7xl mx-auto px-4 py-8">
-    <nav class="text-sm text-white/60 mb-6">
-        <a href="/">Home</a> / <span class="text-white">{{ cat.name }}</span>
-    </nav>
-    <header class="mb-10">
-        <div class="flex items-center gap-3">
-            <h1 class="text-4xl font-extrabold">{{ cat.name }} Games</h1>
-            <span class="badge">{{ p.totalGames }}</span>
-        </div>
-        <p class="text-lg text-white/70 mt-4 max-w-3xl">{{ cat.intro }}</p>
-        {% for guide in editorialCollections | whereEq('category', cat.slug) %}
-        <p class="mt-4"><a href="/collection/{{ guide.slug }}/" class="link-inline">{{ guide.title }} →</a></p>
-        {% endfor %}
-    </header>
-
-
-    {% if p.games.length %}
-    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
-        {% for game in p.games %}
-        {% include 'game-card.njk' %}
-        {% endfor %}
-    </div>
-    {% include 'pagination.njk' %}
-    {% else %}
-    <div class="panel-card p-12 text-center"><p>No games yet.</p></div>
-    {% endif %}
-</div>
+{% set heading = cat.name ~ ' Games' %}
+{% set intro = cat.blurb %}
+{% set entries = p.games %}
+{% include 'directory-list.njk' %}
 {% endblock %}

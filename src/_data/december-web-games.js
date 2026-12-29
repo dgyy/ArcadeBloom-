@@ -14,6 +14,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:formula.mindblown.ai/",
         tags: ["racing", "timing", "skill-based"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -69,6 +70,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "github:sebastianparracom/blastyard",
         tags: ["physics", "brain-burner", "experimental"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -124,6 +126,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "astrocade:01M9MGKR15QHM0BNX8JVHV96E6",
         tags: ["racing", "timing", "skill-based"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -137,6 +140,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:gridhour.gg/",
         tags: ["racing", "multiplayer", "skill-based"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -150,6 +154,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:racing.sideprojects.fun/",
         tags: ["racing", "sandbox", "multiplayer"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -163,6 +168,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "github:Lotte000/apex-run",
         tags: ["racing", "timing", "skill-based"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -176,6 +182,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "github:StarKnightt/jeep-pass",
         tags: ["physics", "sandbox", "experimental"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -189,6 +196,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:slowlane-omega.vercel.app/",
         tags: ["sandbox", "relaxing", "zen"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -202,6 +210,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:afterburn-racing.vercel.app/",
         tags: ["racing", "physics", "timing"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -215,6 +224,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:windupbay.vercel.app/",
         tags: ["racing", "sandbox", "experimental"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -249,6 +259,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:apex-gp-alpine-circuit.humaie-0164.chatgpt.site/",
         tags: ["racing", "timing", "skill-based"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -262,6 +273,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "github:sepehr071/sunflower-drive",
         tags: ["sandbox", "relaxing", "experimental"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -317,6 +329,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "remix:dust-rally",
         tags: ["racing", "retro", "multiplayer"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -330,6 +343,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "spawn:mattshumer/aftershock",
         tags: ["sandbox", "physics", "experimental"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -343,6 +357,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:vespers-requiem.tokengremlin.chatgpt.site/",
         tags: ["timing", "hardcore", "story-rich"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -356,6 +371,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:blackrain-last-district-7gz.tokengremlin.chatgpt.site/",
         tags: ["shooter", "survival", "hardcore"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -369,6 +385,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:sunwind-cycling-h7k9.tokengremlin.chatgpt.site/",
         tags: ["sports", "relaxing", "zen"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -382,6 +399,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:playkoharu.online/",
         tags: ["sandbox", "relaxing", "zen"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -395,6 +413,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:blacktide.ododo1981.chatgpt.site/",
         tags: ["shooter", "timing", "skill-based"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -408,6 +427,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:guizang-isle.op7418.chatgpt.site/",
         tags: ["sandbox", "relaxing", "experimental"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -421,6 +441,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:afterlight-piscine-des-ormes.openai.chatgpt.site/",
         tags: ["puzzle-room", "story-rich", "experimental"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -434,6 +455,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:dark-veil.dimillian.chatgpt.site/",
         tags: ["shooter", "roguelike", "card-game"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -447,6 +469,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:25d.earthtojake.com/",
         tags: ["platformer", "physics", "timing"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -460,6 +483,7 @@ module.exports = [
         licence: "MIT", licenceStatus: "osi-approved",
         sourceKey: "github:kevintngo/keyboard-skies",
         tags: ["platformer", "timing", "skill-based"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -494,6 +518,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:sree.world/exposure",
         tags: ["puzzle-room", "survival", "story-rich"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -507,6 +532,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:mahsumaktas.com/fiske",
         tags: ["physics", "turn-based", "couch-co-op"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -520,6 +546,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "github:Ixe1/3d-pinball-gpt-astra-6-3",
         tags: ["physics", "timing", "skill-based"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -575,6 +602,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:games.tslop.org/slopwater/",
         tags: ["sandbox", "relaxing", "experimental"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -588,6 +616,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "astrocade:01M9MV9Y39CZA95YBFTSRQH3P0",
         tags: ["sandbox", "physics", "experimental"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -601,6 +630,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "astrocade:01M9JKZ0SJNT9CH3GKP4P0WETY",
         tags: ["sandbox", "physics", "survival"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -614,6 +644,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:ringrush.saurav.io/",
         tags: ["racing", "multiplayer", "timing"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -627,6 +658,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:storm-race.vercel.app/",
         tags: ["racing", "timing", "experimental"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -640,6 +672,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:universe-duel.vercel.app/",
         tags: ["shooter", "timing", "skill-based"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -653,6 +686,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:tesana.com/game/fastlane-open-world-racing/play",
         tags: ["racing", "sandbox", "multiplayer"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -666,6 +700,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:bike.daracloud.uk/",
         tags: ["sports", "physics", "skill-based"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -679,6 +714,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:viktorkav.com.br/apoio/uno-com-escada/astra-6-3/",
         tags: ["racing", "physics", "skill-based"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -692,6 +728,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:play.blcnyy.dev/whisker-bay",
         tags: ["sandbox", "platformer", "relaxing"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -705,6 +742,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:foundry-shift.vraserx.chatgpt.site/",
         tags: ["shooter", "multiplayer", "timing"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -718,6 +756,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:iron-harbor-city.notf0208.chatgpt.site/",
         tags: ["sandbox", "physics", "experimental"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -731,6 +770,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:play-glasswork-home.notf0208.chatgpt.site/",
         tags: ["physics", "sandbox", "experimental"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -744,6 +784,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:orbit-rally.vercel.app/",
         tags: ["racing", "physics", "skill-based"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -757,6 +798,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:formula-apex.zg-r-0461.chatgpt.site/",
         tags: ["racing", "timing", "skill-based"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -770,6 +812,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:stillwater-drive.active-skink-2673.chatgpt.site/",
         tags: ["sandbox", "relaxing", "zen"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -783,6 +826,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "remix:drift-park-pro-1",
         tags: ["physics", "timing", "skill-based"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -796,6 +840,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:seaghorse-racing.klumsy.chatgpt.site/",
         tags: ["racing", "timing", "experimental"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -809,6 +854,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:mini-worlds-ride.breno12321.chatgpt.site/",
         tags: ["sports", "racing", "physics"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -822,6 +868,7 @@ module.exports = [
         licence: "MIT", licenceStatus: "osi-approved",
         sourceKey: "github:josh-english-2k18/webgl-games/gpt-6-sunskip",
         tags: ["racing", "shooter", "physics"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -835,6 +882,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:last-second-voyager.bloomy-dove-5058.chatgpt.site/",
         tags: ["survival", "timing", "quick-fix"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -869,6 +917,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:bloodswarm-8.gallantaloha16.chatgpt.site/",
         tags: ["shooter", "survival", "hardcore"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -882,6 +931,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:dead-crossing.swhan0329.chatgpt.site/?lang=en",
         tags: ["shooter", "survival", "timing"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -895,6 +945,7 @@ module.exports = [
         licence: "MIT", licenceStatus: "osi-approved",
         sourceKey: "github:Toltecs101/frostline",
         tags: ["shooter", "survival", "hardcore", "open-source"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -908,6 +959,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:drone-revolt-niboc.thoughtfulhatch8.chatgpt.site/",
         tags: ["shooter", "survival", "timing"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -921,6 +973,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:apagon-baires-93.bouncy-toad-0319.chatgpt.site/",
         tags: ["shooter", "survival", "experimental"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -934,6 +987,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "remix:survivors",
         tags: ["survival", "roguelike", "shooter"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -947,6 +1001,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:action-3d.cheekygleam4096.chatgpt.site/",
         tags: ["timing", "shooter", "skill-based"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -960,6 +1015,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:harbor-gt-production.up.railway.app/",
         tags: ["racing", "timing", "skill-based"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -973,6 +1029,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:sunbreak-arcade.jay-2fd.workers.dev/ultra/",
         tags: ["shooter", "platformer", "couch-co-op"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -986,6 +1043,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:kage-blade-of-night.copperzebra22.chatgpt.site/",
         tags: ["timing", "skill-based", "story-rich"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -999,6 +1057,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:s-shiki-battle-royale.ryuka121212.chatgpt.site/",
         tags: ["survival", "multiplayer", "timing"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -1012,6 +1071,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:shib-survivors-9696.ablemile8.chatgpt.site/",
         tags: ["survival", "timing", "roguelike"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -1025,6 +1085,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:wonderland-x.gooooooooor.chatgpt.site/",
         tags: ["roguelike", "procedurally-generated", "platformer"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -1038,6 +1099,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:everything-eater-3d.stunninglark33.chatgpt.site/",
         tags: ["survival", "timing", "experimental"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -1051,6 +1113,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:again-the-pelican-test.vercel.app/",
         tags: ["survival", "puzzle-room", "experimental"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -1064,6 +1127,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:pelican-ride-3d-7rd.pages.dev/",
         tags: ["platformer", "timing", "quick-fix"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -1077,6 +1141,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:beyond-the-spiderverse.vercel.app/",
         tags: ["sandbox", "relaxing", "experimental"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -1111,6 +1176,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:stillwater-aquarium.vercel.app/",
         tags: ["sandbox", "relaxing", "experimental"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -1124,6 +1190,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:play-last-light.kumodeckreview.chatgpt.site/",
         tags: ["shooter", "survival", "quick-fix"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -1137,6 +1204,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:sundown-bay-drive.btc211-9397.chatgpt.site/",
         tags: ["sandbox", "racing", "experimental"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -1150,6 +1218,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:name-downtown-stunts.finance501456.chatgpt.site/",
         tags: ["sandbox", "physics", "experimental"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -1163,6 +1232,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:astral-strike-orbit7.blissfulsloth3.chatgpt.site/",
         tags: ["shooter", "bullet-hell", "timing"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -1176,6 +1246,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:railgun-drone-game.vercel.app/",
         tags: ["shooter", "survival", "timing"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -1189,6 +1260,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:sudestada.firt.chatgpt.site/",
         tags: ["shooter", "survival", "skill-based"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -1202,6 +1274,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:duskward-3js.vercel.app/",
         tags: ["timing", "hardcore", "skill-based"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -1215,6 +1288,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:emberfall-hollow-playtest.openai.chatgpt.site/",
         tags: ["timing", "story-rich", "retro"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -1228,6 +1302,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:moonpaws-northern-forest.alina3am.chatgpt.site/",
         tags: ["survival", "retro", "timing"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
@@ -1241,6 +1316,7 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:siding-seven-mecha.msz006c1c2.chatgpt.site/",
         tags: ["timing", "couch-co-op", "skill-based"],
+        ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     }
 ];

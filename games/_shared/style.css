@@ -71,3 +71,11 @@ footer { border-top: 1px solid #77889940; padding-top: 24px; padding-bottom: 32p
     .pad-grid { gap: 8px; padding: 10px 0; }
     .status { font-size: 14px; }
 }
+
+@media (max-width: 380px) {
+    .echo .hero { grid-template-columns: minmax(0, 1fr); }
+    .echo .console { padding: 14px; }
+    .echo .console-bar, .echo .toolbar { flex-wrap: wrap; gap: 8px; }
+    .echo .pad-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .echo .pad { min-width: 0; width: 100%; aspect-ratio: auto; }
+}

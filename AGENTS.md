@@ -40,7 +40,7 @@ screenshots[], sourceName, sourceUrl, licence, tags[], addedDate, releaseDate, f
 1. Append to `src/_data/games.js` (or run the import scripts for bulk sources).
 2. Fill every schema field. `category` ∈ the 6 in `site.js`; `tags` ∈ the controlled vocab in `tags.js`; `sourceUrl` is always an outbound link. Every game needs a unique `sourceKey` (upstream identity, e.g. `github:owner/repo`).
 3. Run `npm run validate` — zero errors required.
-4. For AI games, include `ai.types` (`ai-gameplay` and/or `ai-assisted`), `ai.note`, `ai.sourceUrl` (creator disclosure) and `ai.checkedDate`. Do not infer AI use. No gameplay assessment or review-registry registration is required.
+4. When the site owner explicitly identifies a game or a supplied list as AI games, use `ai: { types: ['ai-designated'] }` without further AI verification, a creator disclosure, note or checked date (ADR-0016). Keep existing verified labels. To claim a specific use (`ai-gameplay` and/or `ai-assisted`), retain the creator disclosure in `ai.sourceUrl`, `ai.note` and `ai.checkedDate`. Never combine the general label with a specific use. Do not infer AI use from a host, title or appearance. Standard listing checks still apply. No gameplay assessment or review-registry registration is required.
 5. Run `npm run build` — the detail page, sitemap, and tag pages regenerate automatically.
 6. Thin-content guards: categories need ≥20 games to appear in the nav; tags need ≥8 games to generate a page.
 

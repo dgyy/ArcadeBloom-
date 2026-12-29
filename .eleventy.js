@@ -128,8 +128,14 @@ module.exports = function (eleventyConfig) {
     // JSON-stringify a value for safe embedding in JSON-LD (replaces | dump | safe)
     eleventyConfig.addFilter('toJSON', (value) => JSON.stringify(value));
 
-    // Project the games list down to the search index — only the fields the
-    // client-side filter matches against (slug/name/tagline/category/tags/AI type).
+    // Remote downloads can be missing. Include only existing local images.
+    const { existsSync } = require('node:fs');
+    const availableShots = (shots) => (shots || []).filter((shot) =>
+        existsSync(__dirname + '/src/static' + shot));
+    eleventyConfig.addFilter('availableShots', availableShots);
+
+    // Project the games list down to the search index — only the fields
+    // needed for filtering and the small result cards.
     // Keeps /search/ small and keeps about/howToPlay/licence/sourceUrl out of
     // the inline HTML (extend.md §5.4.2).
     eleventyConfig.addFilter('toSearchIndex', (games) =>
@@ -140,7 +146,8 @@ module.exports = function (eleventyConfig) {
             category: g.category,
             tags: g.tags,
             aiTypes: g.ai ? g.ai.types : [],
-        })))
+            cover: availableShots(g.screenshots)[0],
+        }))).replace(/</g, '\\u003c')
     );
 
     // String helpers for sitemap/template logic
@@ -195,10 +202,13 @@ module.exports = function (eleventyConfig) {
 
     eleventyConfig.addFilter('isIndexable', isIndexable);
     eleventyConfig.addFilter('isEligible', isIndexable);
+    const { aiGroups } = require('./src/_data/site.js');
+    eleventyConfig.addFilter('aiGroup', (type) => aiGroups[type]);
     eleventyConfig.addFilter('withAiType', (games, type) => (games || []).filter((game) =>
         game.ai && game.ai.types.includes(type)));
     eleventyConfig.addFilter('aiGames', (games) => (games || []).filter((game) => game.ai));
     eleventyConfig.addFilter('indexableGames', (games) => (games || []).filter((game) => isIndexable(game.sourceKey)));
+    eleventyConfig.addFilter('playHost', (url) => new URL(url).hostname);
     eleventyConfig.addFilter('licenceLabel', (licence) => licence === 'NOASSERTION' ? 'Not declared' : licence);
     eleventyConfig.addFilter('findGame', (games, slug) => (games || []).find((game) => game.slug === slug));
 

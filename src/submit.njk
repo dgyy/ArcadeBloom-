@@ -7,23 +7,11 @@ robots: noindex, follow
 {% extends 'base.njk' %}
 {% block adsense %}{% endblock %}
 {% block content %}
-<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
-    <header class="max-w-3xl">
-        <p class="eyebrow">Creator submissions + good finds</p>
-        <h1 class="display-h1 text-4xl md:text-6xl mt-3">Got a game we should see?</h1>
-        <p class="text-lg text-paper-70 leading-relaxed mt-6">Indie projects, game-jam surprises, odd little experiments and AI games are welcome. Give us the facts; we will write the catalogue introduction.</p>
-        <p class="text-paper-70 mt-4">Email <a href="mailto:{{ site.contactEmail }}?subject=Game%20submission" class="link-inline">{{ site.contactEmail }}</a>, or prepare a draft below. Nothing is uploaded or sent automatically.</p>
+<div class="reading-page submission-page">
+    <header>
+        <h1>Submit a game</h1>
+        <p>Suggest a browser game by email at <a href="mailto:{{ site.contactEmail }}?subject=Game%20submission" class="link-inline">{{ site.contactEmail }}</a> or prepare a draft here. Nothing is uploaded or sent automatically.</p>
     </header>
-
-    <section class="submission-guide" aria-labelledby="submission-guide-title">
-        <h2 id="submission-guide-title" class="eyebrow">Three things we need</h2>
-        <ol><li><span>01</span><p><strong>The real play link</strong>Send visitors to the creator's own page.</p></li><li><span>02</span><p><strong>Clear attribution</strong>Name the person or studio behind it.</p></li><li><span>03</span><p><strong>AI disclosure</strong>If AI is involved, link the creator's explanation.</p></li></ol>
-    </section>
-
-    <aside class="surface rounded-2xl p-5 mt-6" aria-labelledby="scenario-policy-title">
-        <h2 id="scenario-policy-title" class="text-lg font-semibold">AI Dungeon scenarios</h2>
-        <p class="text-paper-70 mt-2">We accept individual Published scenarios from their creator, or with the creator's explicit permission. Send the direct AI Dungeon share link and an Everyone or Teen rating. Private, Unlisted, Mature and Unrated scenarios are not eligible, and we do not bulk-import Discover.</p>
-    </aside>
 
     <form id="submission-form" class="submission-form surface rounded-2xl p-6 md:p-8 mt-8" data-recipient="{{ site.contactEmail }}" hidden>
         <label for="submission-kind">Submission type</label>
@@ -50,7 +38,7 @@ robots: noindex, follow
         </select>
         <label for="game-ai-source">Creator's AI explanation <span>(URL, if applicable)</span></label>
         <input id="game-ai-source" name="aiSource" type="url" maxlength="500" pattern="https?://.+">
-        <p id="ai-source-help" class="form-note" hidden>AI-labelled entries need a public creator or platform source that explains the AI use. This is attribution, not a score.</p>
+        <p id="ai-source-help" class="form-note" hidden>For these labels, please link to a public creator or platform explanation of how AI was used.</p>
         <fieldset id="ai-dungeon-fields" class="mt-6 border-t border-[var(--hairline-strong)] pt-5" hidden>
             <legend class="font-semibold">AI Dungeon scenario details</legend>
             <label for="scenario-rating">Published content rating <span>(required)</span></label>
@@ -68,7 +56,7 @@ robots: noindex, follow
             <p class="text-sm text-paper-70 mt-3">Use the scenario's Published share URL above. We may ask for the creator's permission message before listing.</p>
         </fieldset>
         <p class="text-sm text-paper-70 mt-5">Include any known price, account or download requirements in the description. We do not need your password or private account details.</p>
-        <button class="btn-primary mt-6" type="submit">Prepare email draft <span aria-hidden="true">→</span></button>
+        <button class="arcade-button mt-6" type="submit">Prepare email draft <span aria-hidden="true">→</span></button>
     </form>
 
     <section id="submission-draft" class="submission-ready mt-8" hidden aria-labelledby="draft-title">
@@ -76,8 +64,13 @@ robots: noindex, follow
         <h2 id="draft-title" class="display-h2 text-2xl mt-2">Review before sending</h2>
         <p role="status" class="text-paper-70 mt-3">Nothing has been sent. Open your email app and send the message, or copy this draft into an email to {{ site.contactEmail }}.</p>
         <textarea id="draft-text" aria-label="Email draft" readonly rows="14" class="w-full bg-ink-2 text-paper border border-[var(--hairline-strong)] rounded-xl p-4 mt-4"></textarea>
-        <a id="draft-link" href="mailto:{{ site.contactEmail }}" class="btn-ghost mt-4">Open email app</a>
+        <a id="draft-link" href="mailto:{{ site.contactEmail }}" class="arcade-button mt-4">Open email app</a>
     </section>
+
+    <aside class="surface rounded-2xl p-5 mt-6" aria-labelledby="scenario-policy-title">
+        <h2 id="scenario-policy-title" class="text-lg font-semibold">AI Dungeon scenarios</h2>
+        <p class="text-paper-70 mt-2">We accept individual Published scenarios from their creator, or with the creator's explicit permission. Send the direct AI Dungeon share link and an Everyone or Teen rating. Private, Unlisted, Mature and Unrated scenarios are not eligible, and we do not bulk-import Discover.</p>
+    </aside>
 
     <noscript>
         <div class="surface rounded-2xl p-6 mt-8">
