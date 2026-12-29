@@ -198,7 +198,12 @@ module.exports = function (eleventyConfig) {
 
     // ADR-0011: one directory-content policy for robots, sitemap and RSS.
     const { createDirectoryPolicy } = require('./scripts/lib/directory-policy.js');
-    const isIndexable = createDirectoryPolicy(require('./src/_data/games.js'));
+    const catalogue = require('./src/_data/games.js');
+    const isIndexable = createDirectoryPolicy(catalogue);
+    const { createRelatedGames } = require('./scripts/lib/related-games');
+    eleventyConfig.addFilter('relatedGames', createRelatedGames(
+        catalogue.filter(game => isIndexable(game.sourceKey)), require('./src/_data/tags.js')
+    ));
 
     eleventyConfig.addFilter('isIndexable', isIndexable);
     eleventyConfig.addFilter('isEligible', isIndexable);

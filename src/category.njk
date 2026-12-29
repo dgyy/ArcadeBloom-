@@ -12,8 +12,9 @@ eleventyComputed:
 {% set cat = site.categories | findCat(p.category) %}
 {% set is_thin = p.totalGames < site.minGamesPerCategory %}
 
-{% block title_tag %}<title>{{ cat.name }} Games — Browse {{ cat.name }} on ArcadeBloom{% if p.totalPages > 1 %} — Page {{ p.page }}{% endif %}</title>{% endblock %}
-{% block meta_description %}<meta name="description" content="{{ cat.blurb }}">{% endblock %}
+{% set title = cat.name ~ " Games" ~ ((" — Page " ~ p.page) if not p.isFirst else "") ~ " — ArcadeBloom" %}
+{% set title_suffix = "" %}
+{% set description = cat.blurb %}
 
 {% block jsonld %}
 <script type="application/ld+json">
