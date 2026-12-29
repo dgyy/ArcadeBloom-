@@ -530,14 +530,13 @@ module.exports = [
         "slug": "cry-in-the-13th",
         "name": "Cry in The 13th",
         "category": "arcade",
-        "tagline": "A 2024 js13kGames entry by Diego Soria Rios — under 13KB of pure craft.",
-        "about": "A* Pathfinding for HTML5 Canvas Tutorial by Christer (McFunkypants) Kaitila Sprites Summer Plains by schwarnhild Sprites Enemy by BTL games Hide before the killer finds you and pray that he won't find your spot. A hide and seek game using Canvas. \n\nCry in The 13th was submitted to the js13kGames 2024 competition by Diego Soria Rios. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk.",
-        "howToPlay": "Cry in The 13th uses standard browser-game controls (keyboard, mouse, or touch). Open the game via the source link below to see the in-game instructions, as controls vary per entry.\n\nAs a js13k entry, expect a focused experience built around one core mechanic. Read the title screen for the specific objective and any special inputs.",
+        "tagline": "Pick a hiding spot before a killer finds your campsite.",
+        "about": "A camping trip on the thirteenth turns into a game of hide-and-seek in Diego Soria Rios’s Cry in The 13th. You can see where you want to hide, but your camper still has to walk there. A distant spot costs precious time.",
+        "howToPlay": "Click to start, then click a destination on the map. Wait for your camper to finish moving before choosing another spot. Try a short route first.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2024",
-            "Author: Diego Soria Rios",
-            "Competition-recognised entry"
+            "Point-and-click movement",
+            "A campsite on the thirteenth",
+            "A limited window to hide"
         ],
         "screenshots": [],
         "sourceName": "js13kGames",
@@ -547,10 +546,9 @@ module.exports = [
         "sourceKey": "js13k:2024:cry-in-the-13th",
         "tags": [
             "13kb",
-            "classic",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "survival",
+            "timing",
+            "quick-fix"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2024",
@@ -1433,14 +1431,13 @@ module.exports = [
         "slug": "floating",
         "name": "Floating",
         "category": "arcade",
-        "tagline": "A 2021 js13kGames entry by Ayoade David — under 13KB of pure craft.",
-        "about": "This is the game's production code, as it was submitted to the js13kGames competition. This is *not* the original source code of the game - unfortunately it was lost to time. \n\nFloating was submitted to the js13kGames 2021 competition by Ayoade David. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk.",
-        "howToPlay": "Floating uses standard browser-game controls (keyboard, mouse, or touch). Open the game via the source link below to see the in-game instructions, as controls vary per entry.\n\nAs a js13k entry, expect a focused experience built around one core mechanic. Read the title screen for the specific objective and any special inputs.",
+        "tagline": "Keep a satellite afloat with a single key or a touch.",
+        "about": "In Ayoade David’s Floating, the same input takes care of every rise. The tricky part is knowing when to let go. Watch the satellite’s power as you fly and compare your score with your best run.",
+        "howToPlay": "Hold a letter key on a keyboard or touch and hold the screen on mobile to float. Release to stop lifting, then try shorter presses for smaller adjustments.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2021",
-            "Author: Ayoade David",
-            "Competition-recognised entry"
+            "Single-key flight",
+            "Touch controls on mobile",
+            "Satellite power and high score displays"
         ],
         "screenshots": [
             "/screenshots/floating.jpg"
@@ -1452,10 +1449,9 @@ module.exports = [
         "sourceKey": "js13k:2021:floating",
         "tags": [
             "13kb",
-            "classic",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "timing",
+            "minimal",
+            "skill-based"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2021",
@@ -1992,14 +1988,13 @@ module.exports = [
         "slug": "catnfish",
         "name": "CatNFish",
         "category": "arcade",
-        "tagline": "A 2025 js13kGames entry by smhaaker — under 13KB of pure craft.",
-        "about": "(thanks ai) run node build.js to: combine js into a single bundle minify a bunch of stuff play with file to increase difficulty / speed / maze weight If i wanted to do more: increase more difficulty between levels. increase enemy speed, maze weight if you want any of the tools to generate sprites, I saved it somewhere. cat game thing for js13k just open index.html. \n\nCatNFish was submitted to the js13kGames 2025 competition by smhaaker. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk. will minify later Experiment for js13k game contest.",
-        "howToPlay": "CatNFish uses standard browser-game controls (keyboard, mouse, or touch). Open the game via the source link below to see the in-game instructions, as controls vary per entry.\n\nAs a js13k entry, expect a focused experience built around one core mechanic. Read the title screen for the specific objective and any special inputs.",
+        "tagline": "Find the fish, then look for a yellow wall to escape.",
+        "about": "In CatNFish by smhaaker, finding your meal is only half the trip. You still need to lead the cat out through a yellow section of the outer wall. The exit room changes, so a familiar route can take you the wrong way.",
+        "howToPlay": "Use the arrow keys to move between rooms. Pick up the fish, then check the outside edges of rooms for a yellow wall. Cross it without getting caught.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2025",
-            "Author: smhaaker",
-            "Competition-recognised entry"
+            "A fish to collect before escaping",
+            "A randomly chosen exit room",
+            "Pixel-art characters"
         ],
         "screenshots": [],
         "sourceName": "js13kGames",
@@ -2009,10 +2004,9 @@ module.exports = [
         "sourceKey": "js13k:2025:catnfish",
         "tags": [
             "13kb",
-            "classic",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "survival",
+            "retro",
+            "quick-fix"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2025",
@@ -2116,15 +2110,13 @@ module.exports = [
         "slug": "m13e",
         "name": "M13E",
         "category": "arcade",
-        "tagline": "A 2024 js13kGames entry by AndreiO — under 13KB of pure craft.",
-        "about": "Each level gives you **13 seconds** to: The further you go, the more coins and obstacles you’ll face, but you’ll always be racing against that 13-second timer. Welcome to **M13E**, a compact yet thrilling game crafted for the js13kGames 2024 competition! This year's theme, **Triskaidekaphobia** (the fear of the number 13), inspired me to create a maze game with a unique twist. \n\nM13E was submitted to the js13kGames 2024 competition by AndreiO. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk. Open `dist/index.html` in your web browser to start the game.",
-        "howToPlay": "M13E uses standard browser-game controls (keyboard, mouse, or touch). Open the game via the source link below to see the in-game instructions, as controls vary per entry.\n\nAs a js13k entry, expect a focused experience built around one core mechanic. Read the title screen for the specific objective and any special inputs.",
+        "tagline": "Find the maze exit in thirteen seconds, with coins along the way.",
+        "about": "AndreiO gives you thirteen seconds for every maze in M13E. Later levels pack in more coins and obstacles without adding time. A portal can take you through a wall, turning what looks like a dead end into a shortcut.",
+        "howToPlay": "Use the arrow keys to steer around lava. Look for the exit first, then take coin detours if the timer allows. Press Space to restart after a loss.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2024",
-            "Author: AndreiO",
-            "Competition-recognised entry",
-            "This year's theme"
+            "A fresh thirteen-second clock per level",
+            "Portals through maze walls",
+            "Coin routes around lava traps"
         ],
         "screenshots": [],
         "sourceName": "js13kGames",
@@ -2134,10 +2126,9 @@ module.exports = [
         "sourceKey": "js13k:2024:m13e",
         "tags": [
             "13kb",
-            "classic",
+            "timing",
             "quick-fix",
-            "experimental",
-            "physics"
+            "skill-based"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2024",
@@ -2334,14 +2325,13 @@ module.exports = [
         "slug": "dont-step-on-thirteen",
         "name": "Dont step on thirteen",
         "category": "arcade",
-        "tagline": "A 2024 js13kGames entry by Daivan Trinh and Håkan Einarsson — under 13KB of pure craft.",
-        "about": "When you do changes in your `src` folder, just `f5` the broswer and you should see the changes. When you are done You should see a dist.zip file in the dist folder. \n\nDont step on thirteen was submitted to the js13kGames 2024 competition by Daivan Trinh and Håkan Einarsson. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk.",
-        "howToPlay": "Dont step on thirteen uses standard browser-game controls (keyboard, mouse, or touch). Open the game via the source link below to see the in-game instructions, as controls vary per entry.\n\nAs a js13k entry, expect a focused experience built around one core mechanic. Read the title screen for the specific objective and any special inputs.",
+        "tagline": "Steer a ship past two laser lines to collect stars.",
+        "about": "Daivan Trinh and Håkan Einarsson turn a pair of coordinates into a flight hazard. Lasers threaten your ship wherever either axis reads thirteen. On the way to each star, check the row and column you’ll enter next.",
+        "howToPlay": "Press Enter to start. Steer with the arrow keys and use Space to boost. Line up a clear run toward a star before accelerating.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2024",
-            "Author: Daivan Trinh and Håkan Einarsson",
-            "Competition-recognised entry"
+            "Star collecting on a grid",
+            "Laser danger on both axes",
+            "A keyboard booster"
         ],
         "screenshots": [],
         "sourceName": "js13kGames",
@@ -2351,10 +2341,9 @@ module.exports = [
         "sourceKey": "js13k:2024:dont-step-on-thirteen",
         "tags": [
             "13kb",
-            "classic",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "timing",
+            "skill-based",
+            "quick-fix"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2024",
