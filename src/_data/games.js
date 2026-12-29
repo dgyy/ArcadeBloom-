@@ -2262,14 +2262,13 @@ module.exports = [
         "slug": "the-sixth-prime",
         "name": "The Sixth Prime",
         "category": "arcade",
-        "tagline": "A 2024 js13kGames entry by Zachary Rankin, David Fagan et al — under 13KB of pure craft.",
-        "about": "Start the development server and go to http://localhost:40001 in your browser. To build the project, run: This will build and bundle the project into the `build/zipped/thirteen.zip` file. You can see this in the output of the build script, for example: This means the package is 3326 bytes, which is 24.98% of the 13kb limit. \n\nThe Sixth Prime was submitted to the js13kGames 2024 competition by Zachary Rankin, David Fagan et al. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk. To lint the project, run: This will run prettier and eslint to make sure everything stays shiny.",
-        "howToPlay": "The Sixth Prime uses standard browser-game controls (keyboard, mouse, or touch). Open the game via the source link below to see the in-game instructions, as controls vary per entry.\n\nAs a js13k entry, expect a focused experience built around one core mechanic. Read the title screen for the specific objective and any special inputs.",
+        "tagline": "Command three warriors and fight through skeletons to free a demon king.",
+        "about": "The demon king is counting on you to break him out. In The Sixth Prime, Zachary Rankin, David Fagan, Joshua Keyes and Andrew Dang put you in charge of three warriors. Switch between them to fight through the skeletons on the way to level thirteen.",
+        "howToPlay": "Press 1, 2 or 3 to select a warrior. Click the map to direct the selected fighter and press Q to use the 13k ability. Fight your way to level thirteen.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2024",
-            "Author: Zachary Rankin, David Fagan et al",
-            "Competition-recognised entry"
+            "Three warriors with individual selection keys",
+            "A special ability on Q",
+            "A thirteen-level rescue mission"
         ],
         "screenshots": [],
         "sourceName": "js13kGames",
@@ -2279,10 +2278,8 @@ module.exports = [
         "sourceKey": "js13k:2024:the-sixth-prime",
         "tags": [
             "13kb",
-            "classic",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "rts",
+            "skill-based"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2024",
@@ -2447,14 +2444,13 @@ module.exports = [
         "slug": "one-guard",
         "name": "One Guard",
         "category": "arcade",
-        "tagline": "A 2023 js13kGames entry by Alpine Games — under 13KB of pure craft.",
-        "about": "Click to start, reset, and shoot Press \"m\" to toggle mute Basic > A slow moving enemy Superfast > Faster green enemy Megafast > Twice as fast red enemy More Arrows > 5 more arrows for every following round Arrow Speed > Faster arrows Bow Speed > Less cooldown between firing arrows Thank you for playing! A 13th century tower defense game, set before the invention of the balloon in 1824. You are the one and only guard protecting the largest defense tower. \n\nOne Guard was submitted to the js13kGames 2023 competition by Alpine Games. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk. Nothing much happens here so you took the job.",
-        "howToPlay": "One Guard uses standard browser-game controls (keyboard, mouse, or touch). Open the game via the source link below to see the in-game instructions, as controls vary per entry.\n\nAs a js13k entry, expect a focused experience built around one core mechanic. Read the title screen for the specific objective and any special inputs.",
+        "tagline": "Defend a tower with a bow and a limited supply of arrows.",
+        "about": "The guard in Alpine Games’ One Guard took the job for the peace and quiet. Now a rival kingdom is attacking. When a fast red enemy overtakes a slower target, you have to decide which one gets your next arrow.",
+        "howToPlay": "Click to start and click to shoot. Watch for the faster green and red enemies. When offered an upgrade, choose faster arrows for shorter flight times or a quicker bow for less waiting between shots.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2023",
-            "Author: Alpine Games",
-            "Competition-recognised entry"
+            "Three enemy speeds",
+            "Separate upgrades for arrow speed and firing rate",
+            "An ammunition upgrade that adds five arrows to each later round"
         ],
         "screenshots": [
             "/screenshots/one-guard.jpg"
@@ -2466,10 +2462,9 @@ module.exports = [
         "sourceKey": "js13k:2023:one-guard",
         "tags": [
             "13kb",
-            "classic",
-            "quick-fix",
-            "minimal",
-            "physics"
+            "tower-defense",
+            "shooter",
+            "skill-based"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2023",
@@ -2678,14 +2673,13 @@ module.exports = [
         "slug": "sails",
         "name": "Sails!",
         "category": "arcade",
-        "tagline": "A 2023 js13kGames entry by Feenposhleen — under 13KB of pure craft.",
-        "about": "This game is a submission to the 2023 edition of the js13k competition. You are an aspiring trader, fighting against the clock to make sweet, sweet deals. The final artifact is a single `index.html` that has everything built in. \n\nSails! was submitted to the js13kGames 2023 competition by Feenposhleen. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk. Bundling and processing simply consists of concatenating all the .js files in `/src` (hence the naming of those), running the result through Closure Compiler, and then inserting the resulting code into the template file at the root of the project along with the CSS.",
-        "howToPlay": "Sails! uses standard browser-game controls (keyboard, mouse, or touch). Open the game via the source link below to see the in-game instructions, as controls vary per entry.\n\nAs a js13k entry, expect a focused experience built around one core mechanic. Read the title screen for the specific objective and any special inputs.",
+        "tagline": "Trade cargo between ports to pay off your debt.",
+        "about": "In Sails! by Feenposhleen, a low price is only half a good deal. You need to find a buyer willing to pay more for the cargo. Out at sea, a passing trader might even offer to swap goods with you.",
+        "howToPlay": "Steer with WASD. Press E at the trade prompt, use WASD to choose goods and quantities, then confirm with E. Close the menu with Q and sail to another port to compare prices.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2023",
-            "Author: Feenposhleen",
-            "Competition-recognised entry"
+            "Port markets with different prices",
+            "Cargo swaps with traders at sea",
+            "A debt to clear through trading profits"
         ],
         "screenshots": [
             "/screenshots/sails.jpg"
@@ -2697,10 +2691,8 @@ module.exports = [
         "sourceKey": "js13k:2023:sails",
         "tags": [
             "13kb",
-            "classic",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "sandbox",
+            "brain-burner"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2023",
@@ -3497,15 +3489,13 @@ module.exports = [
         "slug": "backshooter",
         "name": "Backshooter",
         "category": "arcade",
-        "tagline": "A 2019 js13kGames entry by Emre Guneyler — under 13KB of pure craft.",
-        "about": "How to make a jumping 2D Platformer in vanilla JS To follow along see Setting Up The Workflow. Setting Up The Workflow How to render 3d in 2d canvas js1k demo the making of flatuicolors.com color palette platformer physics markdown anchor link \n\nBackshooter was submitted to the js13kGames 2019 competition by Emre Guneyler. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk.",
-        "howToPlay": "Backshooter uses standard browser-game controls (keyboard, mouse, or touch). Open the game via the source link below to see the in-game instructions, as controls vary per entry.\n\nAs a js13k entry, expect a focused experience built around one core mechanic. Read the title screen for the specific objective and any special inputs.",
+        "tagline": "Time a jump boost and flip gravity to get past spikes.",
+        "about": "The down arrow does two jobs in Emre Guneyler’s Backshooter. Hold it to keep a jump low, then let go for extra lift. Highlighted areas give you another way around the spikes by letting you change which way you fall.",
+        "howToPlay": "Move with Left and Right. Hold Down to limit your jump and release it when you need the boost. Press Up in a highlighted area to change gravity and head for the goal.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2019",
-            "Author: Emre Guneyler",
-            "Competition-recognised entry",
-            "Setting Up The Workflow How to render 3d in 2d canvas js1k demo the making of fl"
+            "Jump height controlled by holding and releasing Down",
+            "Marked zones for gravity changes",
+            "Spike-lined platform routes"
         ],
         "screenshots": [
             "/screenshots/backshooter.jpg"
@@ -3517,10 +3507,9 @@ module.exports = [
         "sourceKey": "js13k:2019:backshooter",
         "tags": [
             "13kb",
-            "classic",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "platformer",
+            "physics",
+            "timing"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2019",
@@ -3562,14 +3551,13 @@ module.exports = [
         "slug": "bring-the-number-back",
         "name": "Bring The Number Back",
         "category": "arcade",
-        "tagline": "A 2019 js13kGames entry by Sergey Chernykh — under 13KB of pure craft.",
-        "about": "Then you both score the opponent's guess and try to guess the opponent's number in turns. The challenge though is that it's an entry for the 2019 Js13kGames coding competition and hence has to be under 13 kb. The game is yet another implementation of the good old Bulls'&'Cows. \n\nBring The Number Back was submitted to the js13kGames 2019 competition by Sergey Chernykh. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk. You and Robot make a four-digit number with no digit duplication.",
-        "howToPlay": "Bring The Number Back uses standard browser-game controls (keyboard, mouse, or touch). Open the game via the source link below to see the in-game instructions, as controls vary per entry.\n\nAs a js13k entry, expect a focused experience built around one core mechanic. Read the title screen for the specific objective and any special inputs.",
+        "tagline": "Crack a robot’s four-digit code before it solves yours.",
+        "about": "Sergey Chernykh’s Bring The Number Back makes you both a codebreaker and a scorekeeper. You and the robot each choose four distinct digits in secret. On your turn, every guess tests two ideas at once. Which digits belong in the code, and which are already in place?",
+        "howToPlay": "Press Space to start. Type four different digits and press Enter to submit. Score the robot’s guesses by counting all matching digits first, then exact positions. If your code is 1234 and the robot guesses 1325, enter 31. Three digits match, but only the 1 is in the right place.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2019",
-            "Author: Sergey Chernykh",
-            "Competition-recognised entry"
+            "Alternating guesses against a robot",
+            "Two clues per guess",
+            "Left and Right move between input positions"
         ],
         "screenshots": [
             "/screenshots/bring-the-number-back.jpg"
@@ -3581,10 +3569,8 @@ module.exports = [
         "sourceKey": "js13k:2019:bring-the-number-back",
         "tags": [
             "13kb",
-            "classic",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "turn-based",
+            "brain-burner"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2019",
