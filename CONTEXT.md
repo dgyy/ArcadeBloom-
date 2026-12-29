@@ -23,7 +23,11 @@ AI participates in the experience: generated story responses, conversational cha
 
 ## AI-assisted creation
 
-The creator describes using AI tools to help make code, art, audio or other parts of the game. Stored as `ai.types: ['ai-assisted']`. It does not imply AI runs during play. A game may carry both types. Each `ai` object also includes `note`, an official `sourceUrl` supporting the disclosure, and `checkedDate`. This is source attribution, not a gameplay assessment or a quality score. Omit unknown AI use.
+The creator describes using AI tools to help make code, art, audio or other parts of the game. Stored as `ai.types: ['ai-assisted']`. It does not imply AI runs during play. A game may carry both types. For either specific type, include `note`, an official `sourceUrl` supporting the disclosure, and `checkedDate`.
+
+## Owner-designated AI game
+
+The site owner explicitly identifies an individual game or a supplied collection as AI games. Use `ai: { types: ['ai-designated'] }` alone. No further AI verification is required. The public label “AI game” leaves the role of AI unspecified. If a creator disclosure supports specific labels, use those instead. Without either basis, omit AI metadata. See ADR-0016.
 
 ## Listing check
 
@@ -50,7 +54,7 @@ The six locked genres are Puzzle, Action, Arcade, Strategy, Racing & Sports, and
 - `/`: picks, latest additions, AI games, genres and a creator submission invitation.
 - `/featured/`: selected games, not a rating or fabricated popularity ranking.
 - `/new/`: newest by actual `addedDate`.
-- `/ai-games/`: AI gameplay and AI-assisted creation, grouped separately. A game may appear in both. Browsable from launch; noindex until eight content-qualified games.
+- `/ai-games/` groups AI gameplay, AI-assisted creation and owner-designated games. A game can appear in both specific groups and counts once. The page stays noindex until eight content-qualified games.
 - `/game/<slug>/`: title, introduction, how to begin, available screenshots, AI disclosure where relevant, creator/licence and an outbound Play action.
 - `/submit/`: prepares an email draft locally; the visitor sends it. Email instructions work without JavaScript. No database submission is implied.
 - `/search/`: client-side discovery over statically accessible game pages; noindex.

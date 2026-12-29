@@ -24,6 +24,21 @@ test('AI types are distinct, with a dual-type game in both groups', async ({ pag
     await expect(page.locator('header nav a[href="/ai-games/"]')).toHaveAttribute('aria-current', 'page');
 });
 
+test('editorial AI selections are discoverable without implying a creator disclosure', async ({ page }) => {
+    const link = 'a[href="/game/formula-racer/"]';
+    await page.goto('/ai-games/');
+    await expect(page.locator('#ai-designated ' + link)).toContainText('AI game');
+    await expect(page.locator('#ai-gameplay ' + link + ', #ai-assisted ' + link)).toHaveCount(0);
+    await page.goto('/search/?q=formula+racer&type=ai-designated');
+    await expect(page.locator('input[value="ai-designated"]')).toBeChecked();
+    await expect(page.locator('#search-results ' + link)).toContainText('AI game');
+    await page.locator('#search-results ' + link).click();
+    await expect(page.locator('.ai-disclosure')).toContainText('ArcadeBloom selection');
+    await expect(page.locator('.ai-disclosure')).not.toContainText(/Creator disclosure|Source checked|During production/);
+    await expect(page.locator('.ai-disclosure__source')).toHaveCount(0);
+    await expect(page.locator('[data-play-slug]').first()).toHaveAttribute('href', 'https://formula.mindblown.ai/');
+});
+
 test('AI game details explain the label and continue AI discovery', async ({ page }) => {
     await page.goto('/game/circuits-royale/');
     await expect(page.getByRole('heading', { name: 'Where AI appears' })).toBeVisible();

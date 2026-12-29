@@ -4,6 +4,8 @@ Checked 2026-12-28 against the 91 links supplied by the owner from [the WeChat r
 
 **88 outbound listings, 3 holds.** All 91 supplied URLs returned HTTP 200 after redirects. This checks the landing document, not a full game session or device compatibility. We compared titles, play URLs and source identities against the catalogue, checked public pages, controls, credits and available repositories, and wrote new introductions. No game code, cover art, scores or play counts were imported.
 
+**2026-12-29 update.** Under [ADR-0016](../adr/0016-owner-designated-ai-games.md), the owner's AI game list now contributes 76 general AI labels alongside the 12 creator-backed AI-assisted labels. All 88 published games appear in the AI directory. The three holds remain unchanged.
+
 ## Reading the table
 
 The submitted handle can be a curator or a platform. Credit follows the project, creator or platform byline. For example, #28 and #29 use the Astrocade publisher account, #63 and #64 use Remix bylines and #86 goes to the [developer-confirmed online game](https://0xfei.itch.io/pocket-fleet). The platform share links for #28 and #30 have been resolved to stable game pages. #35 drops a version parameter. #36 now displays Race My City. #65 uses the spelling on the game page.

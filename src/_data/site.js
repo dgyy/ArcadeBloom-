@@ -16,6 +16,21 @@ module.exports = {
     locale: 'en',
     contactEmail: 'wkrealmadrid@hotmail.com',
 
+    aiGroups: {
+        'ai-gameplay': {
+            label: 'AI in play', style: 'play', title: 'AI in play',
+            description: 'A model responds, generates or judges as you play.',
+        },
+        'ai-assisted': {
+            label: 'AI-assisted', style: 'made', title: 'AI-assisted creation',
+            description: 'The creator used AI to help make code, images, text or sound.',
+        },
+        'ai-designated': {
+            label: 'Other AI games', style: 'general', title: 'Other AI games',
+            description: 'ArcadeBloom lists these as AI games. How each game uses AI is unspecified.',
+        },
+    },
+
     // The fixed 6 top-level categories. Order = nav order.
     // Each must reach >=20 seeded games before its landing page ships.
     categories: [
@@ -65,10 +80,11 @@ module.exports = {
 
     // Nav bar order. Categories are pulled in dynamically in templates.
     staticNav: [
+        { label: 'Discover', href: '/' },
         { label: 'Featured', href: '/featured/' },
-        { label: 'New', href: '/new/' },
-        { label: 'AI Games', href: '/ai-games/' },
-        { label: 'Submit a Game', href: '/submit/' },
+        { label: 'New games', href: '/new/' },
+        { label: 'AI games', href: '/ai-games/' },
+        { label: 'Play here', href: '/play/' },
     ],
 
     // Footer company links

@@ -27,7 +27,7 @@ const HEADER = `// =============================================================
 //   addedDate     string   ISO date — when ArcadeBloom added it (drives /new/)
 //   releaseDate   string   year or ISO date — when the game itself shipped
 //   featured      boolean  editor pick (drives /featured/)
-//   ai            object?  types[], note, sourceUrl, checkedDate (creator disclosure)
+//   ai            object?  types: ['ai-designated'] alone, or disclosed types[] with note, sourceUrl, checkedDate
 //   directoryStatus string? listed (default) | draft | unlisted
 //
 // REMOVED vs legacy schema: plays, rating, image, gameUrl (per ADR-0001).

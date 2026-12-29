@@ -3,7 +3,8 @@
 // ADR-0011: publication quality, not a gameplay assessment, controls indexing.
 const { hostedPath } = require('./hosted-games');
 const STUB = /\b(?:placeholders?|pending|coming soon|description unavailable|details unavailable)\b/i;
-const AI_TYPES = ['ai-gameplay', 'ai-assisted'];
+const DESIGNATED = 'ai-designated';
+const AI_TYPES = ['ai-gameplay', 'ai-assisted', DESIGNATED];
 
 function isWebUrl(value) {
     try {
@@ -17,10 +18,15 @@ function isWebUrl(value) {
 function validateAiMetadata(ai) {
     if (ai === undefined) return [];
     if (!ai || typeof ai !== 'object' || Array.isArray(ai)) return ['ai must be an object'];
+    // ADR-0016: an explicit owner designation makes no claim about the role of AI.
+    if (Array.isArray(ai.types) && ai.types.includes(DESIGNATED)) {
+        return ai.types.length === 1 && Object.keys(ai).length === 1
+            ? [] : ['ai-designated must stand alone without creator disclosure fields or other types'];
+    }
     const errors = [];
     if (!Array.isArray(ai.types) || !ai.types.length || new Set(ai.types).size !== ai.types.length ||
         ai.types.some((type) => !AI_TYPES.includes(type))) {
-        errors.push('ai.types must contain unique ai-gameplay and/or ai-assisted values');
+        errors.push('ai.types must contain unique ai-gameplay and/or ai-assisted values, or ai-designated alone');
     }
     if (typeof ai.note !== 'string' || ai.note.trim().length < 20) errors.push('ai.note must explain the author-disclosed AI use');
     if (!isWebUrl(ai.sourceUrl)) errors.push('ai.sourceUrl must link to the author disclosure');

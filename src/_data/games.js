@@ -19,7 +19,7 @@
 //   addedDate     string   ISO date — when ArcadeBloom added it (drives /new/)
 //   releaseDate   string   year or ISO date — when the game itself shipped
 //   featured      boolean  editor pick (drives /featured/)
-//   ai            object?  types[], note, sourceUrl, checkedDate (creator disclosure)
+//   ai            object?  types: ['ai-designated'] alone, or disclosed types[] with note, sourceUrl, checkedDate
 //   directoryStatus string? listed (default) | draft | unlisted
 //
 // REMOVED vs legacy schema: plays, rating, image, gameUrl (per ADR-0001).
@@ -8186,9 +8186,9 @@ module.exports = [
         "slug": "knight-dreams",
         "name": "Knight Dreams",
         "category": "arcade",
-        "tagline": "A 2023 js13kGames entry by Jani Nykänen — under 13KB of pure craft.",
-        "about": "Knights Dreams (yes I know the title is dumb, I just couldn't come up with a better title that was short enough to fit the space I had reserved for it) is a tiny arcade endless runner action game that was made for js13k competition (2023). You can play it here: https://js13kgames.com/entries/knight-dreams (I'm guessing the url, it might be incorrect, in that case look for the game manually). So, whatever you are going to do this with this code, please don't take any inspiration... \n\nKnight Dreams was submitted to the js13kGames 2023 competition by Jani Nykänen. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk. If you just want to make changes to the code, running `tsc` on the root is sufficient.",
-        "howToPlay": "Knights Dreams (yes I know the title is dumb, I just couldn't come up with a better title that was short enough to fit the space I had reserved for it) is a tiny arcade endless runner action game that was made for js13k competition (2023).\n\nFor full controls and strategy tips, open the game via the source link below — the in-game title screen displays any additional bindings. As a js13k entry, expect a focused single-mechanic experience with a clear objective.",
+        "tagline": "Run across floating islands with a lance in hand.",
+        "about": "Jani Nykänen built Knight Dreams for the 2023 js13kGames competition. The entire endless runner fits in 13 kilobytes, from the clouds above the floating platforms to the oversized lance the knight carries.",
+        "howToPlay": "Keep the knight moving across the platforms for as long as you can. Check the title screen for controls before your first run.",
         "keyFeatures": [
             "Built in under 13 kilobytes (code, art, audio)",
             "Submitted to js13kGames 2023",

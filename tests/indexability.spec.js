@@ -36,7 +36,24 @@ test('unknown keys and duplicate source identities or URLs fail closed', () => {
     expect(urls(duplicate.sourceKey)).toBe(false);
 });
 
-test('AI labels require specific creator disclosures and controlled types', () => {
+test('owner designation waives only AI disclosure and cannot certify specific uses', () => {
+    const ai = { types: ['ai-designated'] };
+    expect(validateAiMetadata(ai)).toEqual([]);
+    const game = { ...hextris, ai };
+    expect(createDirectoryPolicy([game])(game.sourceKey)).toBe(true);
+    for (const override of [{ licence: '' }, { sourceUrl: '' }, { sourceName: '' }, { directoryStatus: 'draft' }]) {
+        expect(createDirectoryPolicy([{ ...game, ...override }])(game.sourceKey)).toBe(false);
+    }
+    for (const type of ['ai-gameplay', 'ai-assisted', 'ai-designated']) {
+        expect(validateAiMetadata({ types: [type, 'ai-designated'] }).length).toBeGreaterThan(0);
+    }
+    for (const type of ['ai-gameplay', 'ai-assisted']) {
+        expect(validateAiMetadata({ types: [type] }).length).toBeGreaterThan(0);
+    }
+    expect(validateAiMetadata({ ...ai, note: 'Unverified creator claim.' }).length).toBeGreaterThan(0);
+});
+
+test('specific AI labels require creator disclosures and controlled types', () => {
     const ai = games.find((game) => game.slug === 'circuits-royale').ai;
     expect(validateAiMetadata(ai)).toEqual([]);
     expect(validateAiMetadata(undefined)).toEqual([]);
