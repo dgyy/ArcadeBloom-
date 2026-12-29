@@ -12,8 +12,9 @@ eleventyComputed:
 
 {% set tag = tags | findTag(p.tag) %}
 
-{% block title_tag %}<title>{{ tag.name }} Games — ArcadeBloom{% if p.totalPages > 1 %} — Page {{ p.page }}{% endif %}</title>{% endblock %}
-{% block meta_description %}<meta name="description" content="{{ tag.description }}">{% endblock %}
+{% set title = tag.name ~ " Games" ~ ((" — Page " ~ p.page) if not p.isFirst else "") ~ " — ArcadeBloom" %}
+{% set title_suffix = "" %}
+{% set description = tag.description %}
 
 {% block content %}
 {% set heading = tag.name %}

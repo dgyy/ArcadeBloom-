@@ -4,8 +4,9 @@ pagination:
     size: 1
     alias: game
 permalink: "/game/{{ game.slug }}/"
+title_suffix: ""
 eleventyComputed:
-    title: "{{ game.name }} — About, How to Play & Source"
+    title: "{{ game.name }} – How to Play | ArcadeBloom"
     description: "{{ game.tagline }}"
     robots: "{{ 'index, follow' if (game.sourceKey | isIndexable) else 'noindex, follow' }}"
 ---
@@ -14,8 +15,7 @@ eleventyComputed:
 {% from 'game-card.njk' import tile %}
 
 {% set cat = site.categories | findCat(game.category) %}
-{% set public_games = games | indexableGames %}
-{% set related = (public_games | aiGames | reject('slug', game.slug) | limit(4)) if game.ai else (public_games | whereEq('category', game.category) | reject('slug', game.slug) | limit(4)) %}
+{% set related = game | relatedGames %}
 
 {% block jsonld %}
 <script type="application/ld+json">

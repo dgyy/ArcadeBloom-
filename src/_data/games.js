@@ -1110,14 +1110,13 @@ module.exports = [
         "slug": "wasteworld",
         "name": "WasteWorld",
         "category": "arcade",
-        "tagline": "A 2022 js13kGames entry by Olivér Sepsik — under 13KB of pure craft.",
-        "about": "You can use the following structure to create new Express routes or Socket.io connection handler. js13kgames.com Game Server Game server for the js13kGames Competition. Add contact@js13kgames.com games as collaborator to your Heroku WebApp. \n\nWasteWorld was submitted to the js13kGames 2022 competition by Olivér Sepsik. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk. Server category rules You can find the official sandbox server at https://github.com/js13kGames/js13kserver.",
-        "howToPlay": "You can use the following structure to create new Express routes or Socket.io connection handler. module.exports = { // Express route to /hello hello => (req, res) { ... The key and value size also counts into the limit!\n\nFor full controls and strategy tips, open the game via the source link below — the in-game title screen displays any additional bindings. As a js13k entry, expect a focused single-mechanic experience with a clear objective.",
+        "tagline": "Gather supplies with friends to restore a wasteland.",
+        "about": "Olivér Sepsik gives your group a shared goal in WasteWorld. To get the World Filtration System running, you’ll need to explore the landscape, gather resources and decide which supplies to spend on crafting along the way.",
+        "howToPlay": "Collect materials as you explore. Press E to open your inventory and compare your supplies with the crafting recipes. Press F to toggle your mask.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2022",
-            "Author: Olivér Sepsik",
-            "Competition-recognised entry"
+            "A shared filtration project",
+            "Crafting with scavenged materials",
+            "A mask you can put on or take off"
         ],
         "screenshots": [
             "/screenshots/wasteworld.jpg"
@@ -1129,10 +1128,8 @@ module.exports = [
         "sourceKey": "js13k:2022:wasteworld",
         "tags": [
             "13kb",
-            "classic",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "sandbox",
+            "multiplayer"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2022",
@@ -8777,15 +8774,14 @@ module.exports = [
         "slug": "orbital-golfing",
         "name": "Orbital Golfing",
         "category": "arcade",
-        "tagline": "A 2021 js13kGames entry by Benjamin Brown — under 13KB of pure craft.",
-        "about": "You can use the following structure to create new Express routes or Socket.io connection handler. Entry for the 2021 https://js13kgames.com/ competition, Server category. js13kgames.com Game Server Game server for the js13kGames Competition. \n\nOrbital Golfing was submitted to the js13kGames 2021 competition by Benjamin Brown. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk. Add contact@js13kgames.com games as collaborator to your Heroku WebApp.",
-        "howToPlay": "You can use the following structure to create new Express routes or Socket.io connection handler. module.exports = { // Express route to /hello hello => (req, res) { ... The key and value size also counts into the limit!\n\nFor full controls and strategy tips, open the game via the source link below — the in-game title screen displays any additional bindings. As a js13k entry, expect a focused single-mechanic experience with a clear objective.",
+        "tagline": "Bend a golf shot around planets and let gravity do the work.",
+        "about": "In Benjamin Brown’s Orbital Golfing, you launch your character toward the hole. Each planet pulls the shot off its initial line. Up to four players can share a lobby, and some holes offer a tempting detour through a coin.",
+        "howToPlay": "Aim to one side of a planet and watch how far gravity bends your path. Collect a coin to stop moving and cut your stroke count before aiming again.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2021",
-            "Author: Benjamin Brown",
-            "Competition-recognised entry",
-            "This is a multiplayer golfing game where the obstacles are planets and gravity i"
+            "Planetary gravity shapes each shot",
+            "Coins act as brakes and save strokes",
+            "Lobbies for up to four players",
+            "Desktop and mobile play"
         ],
         "screenshots": [
             "/screenshots/orbital-golfing.jpg"
@@ -8797,10 +8793,9 @@ module.exports = [
         "sourceKey": "js13k:2021:orbital-golfing",
         "tags": [
             "13kb",
-            "skill-based",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "physics",
+            "sports",
+            "multiplayer"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2021",
@@ -9866,14 +9861,13 @@ module.exports = [
         "slug": "beat-bricks",
         "name": "Beat Bricks",
         "category": "arcade",
-        "tagline": "A 2019 js13kGames entry by Keith Karnage — under 13KB of pure craft.",
-        "about": "You can use the following structure to create new Express routes or Socket.io connection handler. js13kgames.com Game Server Game server for the js13kGames Competition. Add contact@js13kgames.com games as collaborator to your Heroku WebApp. \n\nBeat Bricks was submitted to the js13kGames 2019 competition by Keith Karnage. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk. Server category rules You can find the official sandbox server at https://github.com/js13kGames/js13kserver.",
-        "howToPlay": "You can use the following structure to create new Express routes or Socket.io connection handler. module.exports = { // Express route to /hello hello => (req, res) { ... The key and value size also counts into the limit!\n\nFor full controls and strategy tips, open the game via the source link below — the in-game title screen displays any additional bindings. As a js13k entry, expect a focused single-mechanic experience with a clear objective.",
+        "tagline": "Keep the ball in play and tap to the beat for stronger shots.",
+        "about": "Beat Bricks pairs a brick breaker with a rhythm game. In Keith Karnage’s entry, following the ball is only half the challenge. While you steer the paddle under each rebound, listen for the beat to power up your next shot.",
+        "howToPlay": "Move the paddle with your mouse or finger to catch the ball. Tap in time with the music to give your shots more power.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2019",
-            "Author: Keith Karnage",
-            "Competition-recognised entry"
+            "Mouse and touch controls",
+            "Rhythm timing boosts shot power",
+            "Three tapping patterns"
         ],
         "screenshots": [
             "/screenshots/beat-bricks.jpg"
@@ -9885,10 +9879,9 @@ module.exports = [
         "sourceKey": "js13k:2019:beat-bricks",
         "tags": [
             "13kb",
-            "skill-based",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "rhythm",
+            "timing",
+            "skill-based"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2019",
