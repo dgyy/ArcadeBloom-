@@ -30,3 +30,16 @@ docs/metrics/snapshots/
 evidence/bluesky-posted.json
 # Generated into every capture artifact; downloaded unchanged by assess/publish.
 evidence/artifact-contract.json
+
+# Local design material, research and launch notes
+/design/
+/docs/design/
+/docs/screenshots/
+/docs/research/
+/docs/GROWTH-AUTOMATION-PLAN.md
+/docs/GROWTH-PLAYBOOK.md
+/docs/circle-club-seo.md
+/docs/directory-launch-*.md
+/docs/LAUNCH-CHECKLIST.md
+/docs/OUTREACH-TEMPLATES.md
+/newgames.md

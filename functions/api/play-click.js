@@ -1,10 +1,9 @@
 // functions/api/play-click.js — First-party Play-click aggregate endpoint.
 //
-// Backs issue #5 / GROWTH-AUTOMATION-PLAN.md "Play-click aggregates". This is
+// Backs issue #5 "Play-click aggregates". This is
 // the FIRST server-side code in the repo (the site was previously pure static).
 //
-// Privacy contract (ADR-0004-aligned, GROWTH-AUTOMATION-PLAN.md operating
-// constraint 10): this endpoint stores ONLY a daily aggregate counter. It must
+// Privacy contract. This endpoint stores ONLY a daily aggregate counter. It must
 // NEVER persist IP addresses, cookies, user IDs, full referrer URLs, user
 // agents, or cross-site identifiers. The browser sends the event via
 // sendBeacon/fetch(keepalive) before following the real source link.

@@ -1,7 +1,7 @@
 # Archived by ADR-0011: manual diagnostic use only; not part of listing publication.
 # growth-publish.yml — autonomous publication of assessed evidence.
 #
-# Backs issue #12 / GROWTH-AUTOMATION-PLAN.md Required workflows →
+# Backs issue #12.
 # growth-publish.yml. The ONLY job with repository write credentials.
 # capture (#10) and assess (#11) are read-only; distribution (#18/#19) is
 # gated behind a successful deploy.

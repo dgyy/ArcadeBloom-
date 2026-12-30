@@ -1,7 +1,6 @@
 'use strict';
 
-// Outbound listings checked 2026-12-28. See docs/research/2026-12-28-game-sources.md
-// for the original candidates, attribution checks and deferred entries.
+// Outbound listings checked 2026-12-28.
 module.exports = [
     {
         id: 3068, slug: "formula-racer", name: "Formula Racer", category: "racing-sports",

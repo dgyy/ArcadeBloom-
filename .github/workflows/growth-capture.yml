@@ -1,13 +1,13 @@
 # Archived by ADR-0011: manual diagnostic use only; not part of listing publication.
 # growth-capture.yml — isolated Playwright evidence capture.
 #
-# Backs issue #10 / GROWTH-AUTOMATION-PLAN.md Required workflows →
+# Backs issue #10.
 # growth-capture.yml. Runs on a conservative schedule and on manual dispatch.
 # Picks the highest-priority unprocessed item and captures browser evidence
 # in an ISOLATED job with read-only repository permissions and NO deployment,
 # mail, social, or write credentials (trust boundary per ADR-0007).
 #
-# Priority order (GROWTH-AUTOMATION-PLAN.md): 50 most complete existing games
+# Priority order: 50 most complete existing games
 # → all eleven Featured → Search Console opportunities → underrepresented
 # categories. The queue is computed by scripts/lib/capture-priority.js.
 #
