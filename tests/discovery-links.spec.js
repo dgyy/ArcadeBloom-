@@ -31,8 +31,8 @@ test('archive is noindex and navigation respects category threshold', async ({ p
     }
 });
 
-test('content pages contain no inline advertisement slots', async ({ page }) => {
-    for (const route of ['/', '/featured/', '/new/', '/category/arcade/', '/game/hextris/']) {
+test('directory lists contain no inline advertisement slots', async ({ page }) => {
+    for (const route of ['/', '/featured/', '/new/', '/category/arcade/']) {
         await page.goto(route);
         await expect(page.locator('main ins.adsbygoogle')).toHaveCount(0);
         await expect(page.locator('#game-inline-ad')).toHaveCount(0);

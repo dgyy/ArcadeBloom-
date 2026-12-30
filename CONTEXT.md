@@ -73,6 +73,6 @@ Publication uses PRs with schema, build and Playwright checks. No routine gamepl
 
 Sources include official creator sites, source repositories and jam/itch.io pages. Use verifiable origins rather than competitor distribution portals. Linking to a work does not grant permission to copy its code or images.
 
-Outbound Play clicks are measured anonymously in aggregate; cookies, user profiles and fabricated counts are not part of the directory. Ads stay labelled and separated from Play actions. Detail pages have at most one ad after Source & Licence and before related games. Paid placements never determine editorial selection.
+Outbound Play clicks are measured anonymously in aggregate; cookies, user profiles and fabricated counts are not part of the directory. Ads stay labelled and separated from Play actions. Desktop margins can hold one or two ads. Game detail pages can also show one responsive banner after Source & Licence and before related games (ADR-0017). Paid placements never determine editorial selection.
 
 Existing zero-cost and opt-in correspondence constraints remain. Account onboarding, new spending and destructive production changes require relevant authorization; routine work does not. Sending messages to creators is not implied by checking or listing a game.
