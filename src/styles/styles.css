@@ -524,7 +524,7 @@ a[href="/game/knight-dreams/"] img, .game-shots img[src$="/knight-dreams.jpg"] {
 /* Filtering and compact result rows */
 .search-page { max-width: 1120px; }
 .search-page .directory-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
-.search-controls > input, .archive-search {
+.search-controls > input {
     width: 100%;
     padding: 14px 16px;
     background: white;
@@ -535,7 +535,7 @@ a[href="/game/knight-dreams/"] img, .game-shots img[src$="/knight-dreams.jpg"] {
 }
 .arcade-page input::placeholder, .arcade-page textarea::placeholder { color: var(--paper-60); }
 .search-filters input:checked + span { color: white; background: var(--bloom); border: var(--stroke); box-shadow: 2px 3px var(--paper); }
-#search-summary, #archive-count { color: var(--paper-60); font-weight: 600; margin: 18px 0; font-size: 15px; }
+#search-summary { color: var(--paper-60); font-weight: 600; margin: 18px 0; font-size: 15px; }
 .result-grid, .play-library { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 .search-card, .play-library article {
     display: grid;

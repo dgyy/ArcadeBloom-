@@ -15,10 +15,8 @@ test('every tag link in built game pages has a destination', () => {
     }
 });
 
-test('archive is noindex and navigation respects category threshold', async ({ page }) => {
-    await page.goto('/catalogue/archive/');
-    await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, follow');
-    await expect(page.locator('main a[href="/game/memorygame/"]')).toBeVisible();
+test('navigation respects category threshold after pruning', async ({ page }) => {
+    await page.goto('/');
     const eligible = createDirectoryPolicy(games);
     for (const { slug } of site.categories) {
         const count = games.filter(game => game.category === slug && eligible(game.sourceKey)).length;

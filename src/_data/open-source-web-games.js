@@ -55,16 +55,6 @@ module.exports = [
         tags: ['timing', 'multiplayer', 'couch-co-op', 'quick-fix', 'open-source'], addedDate: '2026-09-22', releaseDate: '2024', featured: false
     },
     {
-        id: 3060, slug: 'openlara-demo', name: 'OpenLara Demo', category: 'action',
-        tagline: 'Try a browser demo of the open engine recreating classic tomb exploration.',
-        about: 'OpenLara is XProger\'s open-source engine for classic Tomb Raider environments. Its official WebGL page provides an authorised demonstration level directly in the browser, showing the engine\'s movement, swimming, climbing and three-dimensional exploration. This listing covers that demo rather than the commercial original game or its data.',
-        howToPlay: 'Load the official demo and use its keyboard controls to move, jump, climb, swim and interact with the environment. Explore the supplied level and consult the on-page control reference if an action is unfamiliar.',
-        keyFeatures: ['Official WebGL demonstration', 'Classic three-dimensional exploration', 'Keyboard and gamepad-style controls', 'Open engine implementation'],
-        screenshots: [], sourceName: 'XProger', sourceUrl: 'http://xproger.info/projects/OpenLara/',
-        licence: 'source-available', licenceStatus: 'source-available', sourceKey: 'github:XProger/OpenLara',
-        tags: ['platformer', 'retro', 'experimental'], addedDate: '2026-09-22', releaseDate: '2016', featured: false
-    },
-    {
         id: 3062, slug: 'open-golf', name: 'Open Golf', category: 'racing-sports',
         tagline: 'Line up compact miniature-golf shots in a clean author-hosted Web build.',
         about: 'Open Golf is Michael Gerdes\' small open-source miniature-golf game, built from a custom C codebase and published as a browser version by its author. Simple courses focus on reading slopes, choosing an angle and controlling shot power rather than navigating menus or progression systems.',

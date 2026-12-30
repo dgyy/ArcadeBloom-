@@ -87,7 +87,7 @@ eleventyComputed:
             <section class="mb-10">
                 <h2 class="display-h2 text-2xl md:text-3xl mb-4">How to Play</h2>
                 <div class="text-paper-70 leading-relaxed space-y-4">
-                    {% for para in game.howToPlay | directoryText | paragraphs %}
+                    {% for para in game.howToPlay | paragraphs %}
                     <p>{{ para }}</p>
                     {% endfor %}
                 </div>
@@ -96,7 +96,7 @@ eleventyComputed:
             <section class="mb-10">
                 <h2 class="display-h2 text-2xl md:text-3xl mb-4">About {{ game.name }}</h2>
                 <div class="text-paper-70 leading-relaxed space-y-4">
-                    {% for para in game.about | directoryText | paragraphs %}
+                    {% for para in game.about | paragraphs %}
                     <p>{{ para }}</p>
                     {% endfor %}
                 </div>

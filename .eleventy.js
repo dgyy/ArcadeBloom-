@@ -120,11 +120,6 @@ module.exports = function (eleventyConfig) {
         return String(text).split(/\n\n+/).map((p) => p.trim()).filter(Boolean);
     });
 
-    // Imported stubs stay noindex; do not promise future reviews to visitors.
-    eleventyConfig.addFilter('directoryText', (text) => String(text || '')
-        .replace(/\s*\((?:This is a )?factual placeholder[^)]*\)/gi, '')
-        .replace(/\s*This is a factual entry; a full review is pending\./gi, '').trim());
-
     // JSON-stringify a value for safe embedding in JSON-LD (replaces | dump | safe)
     eleventyConfig.addFilter('toJSON', (value) => JSON.stringify(value));
 

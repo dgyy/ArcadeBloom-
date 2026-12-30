@@ -12,13 +12,11 @@ test('homepage exposes discovery, AI and creator routes', async ({ page }) => {
     await expect(page.locator('main')).not.toContainText(/read the review/i);
 });
 
-test('AI types are distinct, with a dual-type game in both groups', async ({ page }) => {
+test('AI types are distinct, with separate creator disclosures', async ({ page }) => {
     await page.goto('/ai-games/');
     await expect(page.locator('#ai-gameplay a[href="/game/ai-dungeon/"]')).toBeVisible();
     await expect(page.locator('#ai-assisted a[href="/game/ai-dungeon/"]')).toHaveCount(0);
-    for (const group of ['ai-gameplay', 'ai-assisted']) {
-        await expect(page.locator(`#${group} a[href="/game/circuits-royale/"]`)).toBeVisible();
-    }
+    await expect(page.locator('#ai-assisted a[href="/game/paperroute/"]')).toBeVisible();
     await expect(page.locator('.ai-ledger')).toContainText('Games');
     await expect(page.getByText('How to read the labels')).toBeVisible();
     await expect(page.locator('header nav a[href="/ai-games/"]')).toHaveAttribute('aria-current', 'page');
@@ -40,24 +38,24 @@ test('editorial AI selections are discoverable without implying a creator disclo
 });
 
 test('AI game details explain the label and continue AI discovery', async ({ page }) => {
-    await page.goto('/game/circuits-royale/');
+    await page.goto('/game/ai-dungeon/');
     await expect(page.getByRole('heading', { name: 'Where AI appears' })).toBeVisible();
     await expect(page.locator('.ai-disclosure')).toContainText('During play');
-    await expect(page.locator('.ai-disclosure')).toContainText('During production');
+    await expect(page.locator('.ai-disclosure')).not.toContainText('During production');
     await expect(page.getByRole('link', { name: /creator's explanation/i })).toHaveAttribute('rel', 'noopener nofollow');
     await expect(page.getByRole('heading', { name: 'More AI games' })).toBeVisible();
 });
 
 test('AI listing has attribution and all play actions keep the correct source', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
-    await page.goto('/game/circuits-royale/');
+    await page.goto('/game/ai-dungeon/');
     await expect(page.getByRole('heading', { name: 'Where AI appears' })).toBeVisible();
-    await expect(page.getByRole('link', { name: /creator's explanation/i })).toHaveAttribute('href', /blog.puzzmo.com/);
+    await expect(page.getByRole('link', { name: /creator's explanation/i })).toHaveAttribute('href', 'https://aidungeon.com/');
     const links = page.locator('[data-play-slug]');
     expect(await links.count()).toBeGreaterThan(0);
     for (const link of await links.all()) {
-        await expect(link).toHaveAttribute('href', 'https://royale.circuitsgame.com/');
-        await expect(link).toHaveAttribute('data-play-slug', 'circuits-royale');
+        await expect(link).toHaveAttribute('href', 'https://play.aidungeon.com/');
+        await expect(link).toHaveAttribute('data-play-slug', 'ai-dungeon');
         await expect(link).toHaveAttribute('rel', 'noopener nofollow');
     }
     await expect(page.locator('main')).not.toContainText(/free ·|reviewed here|frequently asked questions/i);
@@ -69,11 +67,9 @@ test('unknown release dates are omitted from structured data', async ({ page }) 
     expect(records.find((record) => record['@type'] === 'VideoGame')).not.toHaveProperty('datePublished');
 });
 
-test('historical stubs remain browsable without promising a future review', async ({ page }) => {
-    for (const slug of ['memorygame', '13-blades', '100days100projects', '0hh1']) {
-        await page.goto(`/game/${slug}/`);
-        await expect(page.locator('main')).not.toContainText(/full review will follow|full review is pending|factual placeholder/i);
-        await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, follow');
+test('retired placeholder and broken game pages are absent', async ({ request }) => {
+    for (const slug of ['memorygame', '13-blades', '100days100projects', '0hh1', 'f-stop', 'circuits-royale']) {
+        expect((await request.get('/game/' + slug + '/')).status()).toBe(404);
     }
 });
 

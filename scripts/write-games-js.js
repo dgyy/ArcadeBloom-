@@ -1,10 +1,14 @@
 #!/usr/bin/env node
 // One-off: regenerate src/_data/games.js from scripts/js13k-games-merged.json,
-// preserving the schema docstring header. Re-run after catalogue updates.
+// preserving the schema docstring header. Never restore retired imports.
 'use strict';
 const fs = require('fs');
 const path = require('path');
 const merged = require('./js13k-games-merged.json');
+const { isImportedPlaceholder } = require('./lib/directory-policy');
+if (merged.some(isImportedPlaceholder)) {
+    throw new Error('The historical import contains retired placeholders. No catalogue changes written.');
+}
 
 const HEADER = `// =============================================================================
 // ArcadeBloom game catalogue — outbound-link directory
@@ -32,9 +36,7 @@ const HEADER = `// =============================================================
 //
 // REMOVED vs legacy schema: plays, rating, image, gameUrl (per ADR-0001).
 //
-// Phase-A entries (js13k import) carry factual placeholder about/howToPlay
-// kept noindex until replaced with useful introductions. See CONTEXT.md
-// "Seed scale strategy".
+// Published entries must contain a game-specific introduction and instructions.
 // =============================================================================
 
 `;

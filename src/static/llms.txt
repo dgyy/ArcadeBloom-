@@ -53,5 +53,5 @@ Every entry must have a recorded, verifiable source. We link out with `rel="noop
 ## Seed sources
 
 1. Open-source GitHub game collections (MIT/GPL/etc.)
-2. Independent author sites (hextris.io, proxx.app, etc.)
+2. Independent author sites such as proxx.app
 3. js13kGames competition entries (2012–2025, 2483 entries total)

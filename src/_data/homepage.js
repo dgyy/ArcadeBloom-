@@ -10,7 +10,7 @@ const newest = (a, b) => b.addedDate.localeCompare(a.addedDate);
 const illustrated = (a, b) => Number(Boolean(b.screenshots.length)) - Number(Boolean(a.screenshots.length)) || newest(a, b);
 const localPicks = publicGames.filter(hostedPath);
 const coverOrder = [
-    'knight-dreams', 'hooping', 'mykonos-island-voxels', 'the-last-spartan',
+    'knight-dreams', 'hooping', 'the-last-spartan',
     'poly-city-racer-turbo', 'bee-kind', 'exit-the-castle', 'litomysl-race', 'sokoban-projekti',
 ];
 const covers = publicGames.filter((game) => !hostedPath(game) && game.screenshots.length);

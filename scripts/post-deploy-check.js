@@ -9,7 +9,7 @@
 // back the Cloudflare deployment and open a revert PR.
 //
 // Usage:
-//   node scripts/post-deploy-check.js --base=https://arcadebloom.com [--slug=hextris]
+//   node scripts/post-deploy-check.js --base=https://arcadebloom.com [--slug=proxx]
 //
 // This script makes only read-only GET requests. Rollback is the workflow's
 // job (it holds the Cloudflare API token); this script just decides whether
@@ -27,7 +27,7 @@ const args = Object.fromEntries(
 function die(msg, code = 1) { console.error('✗ ' + msg); process.exit(code); }
 
 const base = (args.base || 'https://arcadebloom.com').replace(/\/$/, '');
-const slug = args.slug || 'hextris';
+const slug = args.slug || 'proxx';
 const failures = [];
 
 async function fetchText(url) {

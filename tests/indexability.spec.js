@@ -6,40 +6,41 @@ const path = require('path');
 const games = require('../src/_data/games.js');
 const site = require('../src/_data/site.js');
 const { createDirectoryPolicy, validateAiMetadata } = require('../scripts/lib/directory-policy.js');
-const hextris = games.find((game) => game.slug === 'hextris');
+const proxx = games.find((game) => game.slug === 'proxx');
 const isIndexable = createDirectoryPolicy(games);
 
 test('useful sourced content is indexable without an evidence record', () => {
-    expect(createDirectoryPolicy([hextris])(hextris.sourceKey)).toBe(true);
-    expect(createDirectoryPolicy([{ ...hextris, about: hextris.about + ' Controls vary depending on your device.' }])(hextris.sourceKey)).toBe(true);
+    expect(createDirectoryPolicy([proxx])(proxx.sourceKey)).toBe(true);
+    expect(createDirectoryPolicy([{ ...proxx, about: proxx.about + ' Controls vary depending on your device.' }])(proxx.sourceKey)).toBe(true);
 });
 
 test('missing attribution, short copy, placeholders and explicit exclusions stay noindex', () => {
     for (const override of [
         { sourceName: '' }, { sourceUrl: 'javascript:alert(1)' },
-        { sourceUrl: 'https://arcadebloom.com/game/hextris/' },
+        { sourceUrl: 'https://arcadebloom.com/game/proxx/' },
         { about: 'Too short.' }, { howToPlay: 'Instructions pending.' },
-        { about: hextris.about + ' Placeholder.' },
+        { about: proxx.about + ' Placeholder.' },
+        { howToPlay: 'This game uses standard browser-game controls (keyboard, mouse, or touch). Open the game for details.' },
         { directoryStatus: 'draft' }, { directoryStatus: 'unlisted' },
     ]) {
-        expect(createDirectoryPolicy([{ ...hextris, ...override }])(hextris.sourceKey)).toBe(false);
+        expect(createDirectoryPolicy([{ ...proxx, ...override }])(proxx.sourceKey)).toBe(false);
     }
 });
 
 test('unknown keys and duplicate source identities or URLs fail closed', () => {
     expect(isIndexable('unknown:game')).toBe(false);
-    const policy = createDirectoryPolicy([hextris, { ...hextris, slug: 'copy' }]);
-    expect(policy(hextris.sourceKey)).toBe(false);
-    const duplicate = { ...hextris, slug: 'copy', sourceKey: 'url:duplicate' };
-    const urls = createDirectoryPolicy([hextris, duplicate]);
-    expect(urls(hextris.sourceKey)).toBe(false);
+    const policy = createDirectoryPolicy([proxx, { ...proxx, slug: 'copy' }]);
+    expect(policy(proxx.sourceKey)).toBe(false);
+    const duplicate = { ...proxx, slug: 'copy', sourceKey: 'url:duplicate' };
+    const urls = createDirectoryPolicy([proxx, duplicate]);
+    expect(urls(proxx.sourceKey)).toBe(false);
     expect(urls(duplicate.sourceKey)).toBe(false);
 });
 
 test('owner designation waives only AI disclosure and cannot certify specific uses', () => {
     const ai = { types: ['ai-designated'] };
     expect(validateAiMetadata(ai)).toEqual([]);
-    const game = { ...hextris, ai };
+    const game = { ...proxx, ai };
     expect(createDirectoryPolicy([game])(game.sourceKey)).toBe(true);
     for (const override of [{ licence: '' }, { sourceUrl: '' }, { sourceName: '' }, { directoryStatus: 'draft' }]) {
         expect(createDirectoryPolicy([{ ...game, ...override }])(game.sourceKey)).toBe(false);
@@ -54,8 +55,9 @@ test('owner designation waives only AI disclosure and cannot certify specific us
 });
 
 test('specific AI labels require creator disclosures and controlled types', () => {
-    const ai = games.find((game) => game.slug === 'circuits-royale').ai;
+    const ai = games.find((game) => game.slug === 'ai-dungeon').ai;
     expect(validateAiMetadata(ai)).toEqual([]);
+    expect(validateAiMetadata({ ...ai, types: ['ai-gameplay', 'ai-assisted'] })).toEqual([]);
     expect(validateAiMetadata(undefined)).toEqual([]);
     for (const override of [
         { types: ['looks-ai'] }, { types: [] }, { types: ['ai-gameplay', 'ai-gameplay'] },
@@ -76,7 +78,7 @@ test('built robots and sitemap agree for every catalogue entry', () => {
         expect(sitemap.includes(`/game/${game.slug}/</loc>`)).toBe(eligible);
     }
     expect(qualified).toBeGreaterThan(0);
-    expect(stubs).toBeGreaterThan(0);
+    expect(stubs).toBe(0);
 });
 
 test('AI and submission landing pages respect thin-content and utility exclusions', async ({ page }) => {
@@ -93,16 +95,15 @@ test('AI and submission landing pages respect thin-content and utility exclusion
 });
 
 test('public discovery hubs only expose content-qualified game records', async ({ page }) => {
-    const stub = games.find((game) => !isIndexable(game.sourceKey));
-    expect(stub).toBeTruthy();
-    for (const url of ['/', '/new/', `/category/${stub.category}/`, '/search/']) {
+    const retiredSlug = 'memorygame';
+    for (const url of ['/', '/new/', '/category/puzzle/', '/search/']) {
         await page.goto(url);
-        await expect(page.locator(`main a[href="/game/${stub.slug}/"]`)).toHaveCount(0);
+        await expect(page.locator(`main a[href="/game/${retiredSlug}/"]`)).toHaveCount(0);
     }
 
     const searchIndex = (await page.locator('script').allTextContents()).find((text) => text.includes('var games ='));
     expect(searchIndex).toBeTruthy();
-    expect(searchIndex).not.toContain(`"slug":"${stub.slug}"`);
+    expect(searchIndex).not.toContain(`"slug":"${retiredSlug}"`);
 });
 
 test('legacy Pages Functions return a real 410 response', async () => {
