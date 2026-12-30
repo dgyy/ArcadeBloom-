@@ -63525,4 +63525,33 @@ module.exports = [
             "checkedDate": "2026-12-30"
         }
     },
+    {
+        "id": 3161,
+        "slug": "checkersclub",
+        "name": "CheckersClub",
+        "category": "strategy",
+        "tagline": "Play seven variants of checkers or practise tricky captures in puzzles.",
+        "about": "CheckersClub lets you challenge a friend, find an online opponent or play against the computer. Try American checkers on an 8×8 board, then switch to International on a 10×10 board to see how the extra space changes your openings. Between games, you can practise spotting a series of jumps with hints in the puzzle section.",
+        "howToPlay": "Choose a variant and a time control in the lobby. Start a match, invite a friend or select Play bots. In American checkers, move diagonally forward and jump over an opposing piece into an empty square to capture it.",
+        "keyFeatures": [
+            "Seven rule sets including American, Brazilian and International checkers",
+            "Timed online matches and private invitations",
+            "Computer opponents at different skill levels",
+            "Capture puzzles with optional hints"
+        ],
+        "screenshots": [],
+        "sourceName": "CheckersClub team",
+        "sourceUrl": "https://checkersclub.com/lobby",
+        "licence": "NOASSERTION",
+        "licenceStatus": "noassertion",
+        "sourceKey": "url:checkersclub.com/lobby",
+        "tags": [
+            "board-game",
+            "turn-based",
+            "multiplayer"
+        ],
+        "addedDate": "2026-12-30",
+        "releaseDate": "unknown",
+        "featured": false
+    },
 ];
