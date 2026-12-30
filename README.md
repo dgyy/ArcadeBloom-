@@ -19,7 +19,7 @@ ArcadeBloom is a curated directory for independent browser games, game-jam proje
 
 Most catalogue entries are outbound links to their creators. The [play library](https://arcadebloom.com/play/) contains explicit owner-authorized exceptions: Circle Club, Pulse Lock, Echo Vault and the pinned CC0 Web build of Anarch. Hosting is restricted by [`scripts/lib/hosted-games.js`](scripts/lib/hosted-games.js) and ADR-0013 through ADR-0015; it does not extend to other third-party games.
 
-Every published entry records its source, official play URL and available licence information. AI labels are based on creator disclosures and distinguish AI used during gameplay from AI-assisted creation. Unknown details are left unknown rather than inferred.
+Every published entry records its source, official play URL and available licence information. The site owner can explicitly designate AI games. Creator disclosures support the more specific labels for AI in play and AI-assisted creation.
 
 The catalogue covers Puzzle, Action, Arcade, Strategy, Racing & Sports, and Simulation. Entries come from verifiable sources including js13kGames, open-source repositories and independent creator sites.
 
@@ -91,7 +91,7 @@ The authoritative schema is documented at the top of [`src/_data/games.js`](src/
 2. Edit [`src/_data/games.js`](src/_data/games.js), filling the schema fields. New entries need a unique `sourceKey` (for example, `github:owner/repo`) and a monotonic ID. Preserve existing slugs.
 3. Select a category from [`site.js`](src/_data/site.js) and tags from [`tags.js`](src/_data/tags.js). Include gameplay tags and consistent `licenceStatus` metadata; do not introduce free-text tags.
 4. Write an original, source-grounded tagline, introduction, getting-started instructions and feature list. Use only screenshots you have permission to publish. Never invent ratings, play counts or provenance.
-5. For disclosed AI use, include `ai.types` (`ai-gameplay` and/or `ai-assisted`), `ai.note`, `ai.sourceUrl` and `ai.checkedDate`. Omit AI metadata when use is unknown. A gameplay review or review-registry entry is not required.
+5. For games or lists explicitly designated by the site owner, `ai: { types: ['ai-designated'] }` is sufficient. For disclosed AI use, include `ai.types` (`ai-gameplay` and/or `ai-assisted`), `ai.note`, `ai.sourceUrl` and `ai.checkedDate` instead. Otherwise omit AI metadata. See [ADR-0016](docs/adr/0016-owner-designated-ai-games.md).
 6. Run the validation and test commands above. The build regenerates detail pages and eligible discovery pages automatically.
 
 Import utilities live under `scripts/`: `fetch-js13k.js` / `build-catalogue.js`, `fetch-leereilly.js` / `merge-leereilly.js`, and `write-games-js.js`. Review generated catalogue changes for attribution and duplicates before committing.

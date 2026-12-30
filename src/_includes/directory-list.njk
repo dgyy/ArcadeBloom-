@@ -1,0 +1,35 @@
+{% from 'game-card.njk' import tile %}
+{% from 'arcade-icon.njk' import icon %}
+<div class="home-shell directory">
+    <nav class="genres" aria-label="Browse by interest">
+        <a href="/search/">{{ icon('all') }}All games</a>
+        {% for genre in homepage.genres %}
+        <a href="/category/{{ genre.slug }}/"{% if p.category == genre.slug %} aria-current="page"{% endif %}>{{ icon(genre.slug) }}{{ genre.name }}</a>
+        {% endfor %}
+        <div class="genres__tags">
+            {% for shortcut in homepage.shortcuts %}
+            <a href="/tag/{{ shortcut.slug }}/"{% if p.tag == shortcut.slug %} aria-current="page"{% endif %}>{{ shortcut.name }}</a>
+            {% endfor %}
+        </div>
+    </nav>
+    <section>
+        <header class="directory-heading">
+            <h1>{{ heading }} <span class="total">{{ p.totalGames or entries.length }}</span></h1>
+            <p>{{ intro }}</p>
+            {% if cat.intro %}
+            <details><summary>About {{ cat.name }} games</summary><p>{{ cat.intro }}</p></details>
+            {% for guide in editorialCollections | whereEq('category', cat.slug) %}
+            <a href="/collection/{{ guide.slug }}/" class="link-inline">{{ guide.title }} →</a>
+            {% endfor %}
+            {% endif %}
+        </header>
+        {% if entries.length %}
+        <div class="home-grid">
+            {% for game in entries %}{{ tile(game, site.categories, loop.index <= 4) }}{% endfor %}
+        </div>
+        {% include 'pagination.njk' %}
+        {% else %}
+        <p>No games yet. <a href="/search/" class="link-inline">Browse all games</a></p>
+        {% endif %}
+    </section>
+</div>
