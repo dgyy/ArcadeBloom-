@@ -35,16 +35,11 @@ test('search round trip retains edited query and AI type, with a reset for empty
     await expect(page.locator('#search-more')).toBeVisible();
 });
 
-test('archive filters locally and does not lose records when cleared', async ({ page }) => {
-    await page.goto('/catalogue/archive/');
-    const input = page.locator('#archive-filter');
-    const records = page.locator('.archive-list li:visible');
-    const initial = await records.count();
-    await input.fill('memorygame');
-    await expect(page.locator('main a[href="/game/memorygame/"]')).toBeVisible();
-    expect(await records.count()).toBeLessThan(initial);
-    await input.clear();
-    await expect(records).toHaveCount(initial);
+test('search no longer links to the retired placeholder archive', async ({ page }) => {
+    await page.goto('/search/');
+    await expect(page.locator('a[href="/catalogue/archive/"]')).toHaveCount(0);
+    await page.locator('#search-q').fill('memorygame');
+    await expect(page.locator('a[href="/game/memorygame/"]')).toHaveCount(0);
 });
 
 test('small screens keep the AI shelf, mobile menu and memory board accessible', async ({ page }) => {

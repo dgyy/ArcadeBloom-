@@ -16,19 +16,19 @@ const catalogueRedirects = require('../src/_data/catalogueRedirects.js');
 // Sample of game slugs present in the catalogue — used to parametrise checks.
 // If the catalogue shrinks below these, update accordingly.
 const GAME_SLUGS = [
-    'hextris', 'proxx', '2048',
+    'proxx', 'checkersclub', '2048',
     'zombie-survival-fps', 'nyan-bomber', 'neon-velocity', 'fractured-flicks',
     'wallbrawl', 'sokoban-projekti', 'hooping',
-    'mykonos-island-voxels', 'slashsaber', 'black-trigram', 'ugh-guys',
+    'bridge-stress-test', 'slashsaber', 'black-trigram', 'ugh-guys',
     'swiishh', 'hexkingdom',
     'litomysl-race', 'isekai-gemcraft',
     'ultimate-tic-tac-toe-cyberpunk', 'windsurf-simulator',
     'depo-doom', 'flipside', 'monster-tapper-pro',
-    'chemistry-sandbox', 'epoch-tower-defense', 'algoarena',
+    'chemistry-sandbox', 'epoch-tower-defense', 'starship-rivals',
     'signal-defender', 'neon-dopamine', 'bye-bye-alien',
     'gesture-bubble-shooter', 'memory-heist',
     'alienix', 'space-jam-shooter', 'love-quest',
-    'magic-arena', 'poly-city-racer-turbo',
+    'hiddeno', 'poly-city-racer-turbo',
     'rock-paper-scissors-3d',
 ];
 const CATEGORY_SLUGS = ['puzzle', 'racing-sports', 'simulation'];
@@ -259,10 +259,10 @@ test.describe('No-JS content visibility', () => {
     test('game page shows About + How to Play without JS', async ({ browser }) => {
         const ctx = await browser.newContext({ javaScriptEnabled: false });
         const page = await ctx.newPage();
-        await page.goto('/game/hextris/');
+        await page.goto('/game/proxx/');
 
-        await expect(page.locator('h1', { hasText: 'Hextris' })).toBeVisible();
-        await expect(page.locator('h2', { hasText: 'About Hextris' })).toBeVisible();
+        await expect(page.locator('h1', { hasText: 'PROXX' })).toBeVisible();
+        await expect(page.locator('h2', { hasText: 'About PROXX' })).toBeVisible();
         await expect(page.locator('h2', { hasText: 'How to Play' })).toBeVisible();
         await expect(page.locator('h2', { hasText: 'Key Features' })).toBeVisible();
         // Outbound CTA must be present even without JS (hero, mid-page, sticky = 3)
@@ -296,8 +296,8 @@ test.describe('No legacy artifacts', () => {
         '/featured/',
         '/new/',
         '/category/puzzle/',
-        '/game/hextris/',
         '/game/proxx/',
+        '/game/checkersclub/',
     ];
 
     for (const path of PAGES_TO_CHECK) {
@@ -341,7 +341,7 @@ test.describe('SEO essentials', () => {
     });
 
     test('game page has VideoGame + BreadcrumbList structured data', async ({ page }) => {
-        await page.goto('/game/hextris/');
+        await page.goto('/game/proxx/');
         const jsonld = await page.locator('script[type="application/ld+json"]').allTextContents();
         const combined = jsonld.join('\n');
         expect(combined).toContain('"@type": "VideoGame"');

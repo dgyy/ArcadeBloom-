@@ -2,7 +2,7 @@ const { test, expect } = require('@playwright/test');
 
 test('catalogue rails fit both desktop sizes and the single-rail layout', async ({ page }) => {
     await page.route('https://pagead2.googlesyndication.com/**', route => route.fulfill({ body: '', contentType: 'application/javascript' }));
-    for (const path of ['/', '/game/hextris/', '/new/', '/ai-games/']) {
+    for (const path of ['/', '/game/proxx/', '/new/', '/ai-games/']) {
         await page.setViewportSize({ width: 1440, height: 900 });
         await page.goto(path);
         for (const width of [1440, 1646, 1920, 1439, 1280, 1279, 1024]) {
@@ -30,7 +30,7 @@ test('catalogue rails fit both desktop sizes and the single-rail layout', async 
 
 test('zooming back and forth requests each slot only once', async ({ page }) => {
     await page.setViewportSize({ width: 1366, height: 900 });
-    await page.goto('/game/hextris/');
+    await page.goto('/game/proxx/');
     const requests = () => page.evaluate(() => window.adsbygoogle.length);
     await expect.poll(requests).toBe(3);
     for (const width of [1646, 1024, 390, 1366, 1440]) {
@@ -64,7 +64,7 @@ test('rails follow content edges and use available space below 1600px', async ({
 
 test('mobile detail banner stays clear of Play and collapses when unfilled', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
-    await page.goto('/game/hextris/');
+    await page.goto('/game/proxx/');
     const banner = page.locator('.game-notes ~ #game-inline-ad');
     await expect(banner.locator('ins[data-ad-slot="7984158181"][data-ad-format="horizontal"]')).toHaveCount(1);
     await expect(page.locator('#game-inline-ad ~ section .home-grid')).toHaveCount(1);

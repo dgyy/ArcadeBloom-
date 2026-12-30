@@ -19,7 +19,7 @@
 const games = require('../src/_data/games.js');
 const tags = require('../src/_data/tags.js');
 const site = require('../src/_data/site.js');
-const { validateAiMetadata } = require('./lib/directory-policy.js');
+const { validateAiMetadata, isImportedPlaceholder } = require('./lib/directory-policy.js');
 
 const STRICT = process.argv.includes('--strict');
 const VERBOSE = process.argv.includes('--verbose');
@@ -187,7 +187,9 @@ games.forEach((g, i) => {
         const w = String(g.howToPlay).split(/\s+/).filter(Boolean).length;
         if (w < 10) warnings.push(`${loc}: howToPlay is ${w} words (<10 directory minimum for indexing)`);
     }
-    if (/placeholder|pending/i.test(String(g.about) + String(g.howToPlay))) {
+    if (isImportedPlaceholder(g)) {
+        errors.push(`${loc}: replace the imported placeholder with specific game information before listing`);
+    } else if (/\b(?:placeholder|pending)\b/i.test([g.about, g.howToPlay].join(' '))) {
         warnings.push(`${loc}: about/howToPlay carries placeholder/pending wording (factual stub — upgrade before indexing)`);
     }
 });

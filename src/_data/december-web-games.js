@@ -788,20 +788,6 @@ module.exports = [
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },
     {
-        id: 3119, slug: "formula-apex", name: "Formula Apex: Grand Prix", category: "racing-sports",
-        tagline: "Set the conditions for a three-lap Grand Prix.",
-        about: "Formula Apex starts at the circuit selector, where you can plan a daytime race or switch on the night setting. Check the weather before going into the garage, then look for a chance to use the overtake command on track.",
-        howToPlay: "Select a circuit, review Controls and enter the garage. Start the Grand Prix and use Shift to overtake on a clear stretch.",
-        keyFeatures: ["Circuit selection", "Night racing", "Overtake control"],
-        screenshots: [], sourceName: "ozzgurolabilir",
-        sourceUrl: "https://formula-apex.zg-r-0461.chatgpt.site/",
-        licence: "NOASSERTION", licenceStatus: "noassertion",
-        sourceKey: "url:formula-apex.zg-r-0461.chatgpt.site/",
-        tags: ["racing", "timing", "skill-based"],
-        ai: { types: ["ai-designated"] },
-        addedDate: "2026-12-28", releaseDate: "unknown", featured: false
-    },
-    {
         id: 3120, slug: "stillwater-drive", name: "Stillwater Drive", category: "simulation",
         tagline: "Drive beside waterfalls or watch the mountains roll past.",
         about: "Alder Pass winds past waterfalls, a covered bridge and an Alpine lake. Take the wheel for the bends or hand it over to Auto and adjust the cruising speed while the scenery and soundtrack carry on around you.",
@@ -1001,20 +987,6 @@ module.exports = [
         licence: "NOASSERTION", licenceStatus: "noassertion",
         sourceKey: "url:action-3d.cheekygleam4096.chatgpt.site/",
         tags: ["timing", "shooter", "skill-based"],
-        ai: { types: ["ai-designated"] },
-        addedDate: "2026-12-28", releaseDate: "unknown", featured: false
-    },
-    {
-        id: 3134, slug: "harbor-gt", name: "Harbor GT: Aftertide", category: "racing-sports",
-        tagline: "Drift around a waterfront lit by towers after dark.",
-        about: "Harbor GT offers three choices on the starting screen, with a rotating view before you head to the waterfront. Once the race begins, two laps give you a chance to try a different line through the same illuminated bends.",
-        howToPlay: "Drag to orbit the preview and press Enter to race. Drive with WASD, drift with Space and use Shift to boost.",
-        keyFeatures: ["Two-lap format", "Night waterfront", "Drift and boost controls"],
-        screenshots: [], sourceName: "Fahim Rohmon",
-        sourceUrl: "https://harbor-gt-production.up.railway.app/",
-        licence: "NOASSERTION", licenceStatus: "noassertion",
-        sourceKey: "url:harbor-gt-production.up.railway.app/",
-        tags: ["racing", "timing", "skill-based"],
         ai: { types: ["ai-designated"] },
         addedDate: "2026-12-28", releaseDate: "unknown", featured: false
     },

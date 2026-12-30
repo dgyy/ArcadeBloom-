@@ -6,6 +6,11 @@ const STUB = /\b(?:placeholders?|pending|coming soon|description unavailable|det
 const DESIGNATED = 'ai-designated';
 const AI_TYPES = ['ai-gameplay', 'ai-assisted', DESIGNATED];
 
+function isImportedPlaceholder(game) {
+    return /factual placeholder|full review (?:is pending|will follow)|guide pending|uses standard browser-game controls|most js13kgames entries use/i
+        .test([game.about, game.howToPlay].join(' '));
+}
+
 function isWebUrl(value) {
     try {
         const url = new URL(value);
@@ -44,7 +49,7 @@ function hasDirectoryContent(game) {
         typeof game[key] === 'string' && game[key].trim())) return false;
     if (!isWebUrl(game.sourceUrl) || (/(^|\.)arcadebloom\.com$/i.test(new URL(game.sourceUrl).hostname) && !hostedPath(game))) return false;
     if (validateAiMetadata(game.ai).length) return false;
-    // Concise descriptions are welcome. Stubs remain browsable but noindex.
+    if (isImportedPlaceholder(game)) return false;
     const words = (value) => typeof value === 'string' ? value.trim().split(/\s+/).filter(Boolean).length : 0;
     return words(game.tagline) >= 5 && words(game.about) >= 30 && words(game.howToPlay) >= 10 &&
         !STUB.test([game.tagline, game.about, game.howToPlay].join(' '));
@@ -70,4 +75,4 @@ function createDirectoryPolicy(games = []) {
     return (sourceKey) => decisions.get(sourceKey) === true;
 }
 
-module.exports = { createDirectoryPolicy, hasDirectoryContent, validateAiMetadata, AI_TYPES, isWebUrl };
+module.exports = { createDirectoryPolicy, hasDirectoryContent, isImportedPlaceholder, validateAiMetadata, AI_TYPES, isWebUrl };
