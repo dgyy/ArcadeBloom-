@@ -1,7 +1,7 @@
 // =============================================================================
 // capture-priority.js — compute the capture queue order per the growth plan.
 //
-// Backs issue #10. Priority (GROWTH-AUTOMATION-PLAN.md growth-capture.yml):
+// Backs issue #10. Priority (growth-capture.yml):
 //   1. the 50 most complete existing games (longest About + HowToPlay + has
 //      screenshot) — quickest wins to promote to eligible
 //   2. all eleven Featured games

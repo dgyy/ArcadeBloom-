@@ -1,6 +1,6 @@
 'use strict';
 
-// Browser-playable projects verified from newgames.md on 2026-09-22.
+// Browser-playable projects verified on 2026-09-22.
 // sourceUrl always points to the creator-controlled play page. The hostedPath
 // allowlist may offer a local mirror without weakening upstream attribution.
 module.exports = [

@@ -1,6 +1,6 @@
 # growth-report.yml — weekly metrics snapshot for the 120-day growth contract.
 #
-# Backs issue #6 / GROWTH-AUTOMATION-PLAN.md Required workflows →
+# Backs issue #6.
 # growth-report.yml. Runs weekly and on manual dispatch. Emits a dated
 # metrics snapshot covering every line of the contract:
 #   - Google Search Console impressions/clicks/CTR (issue #16 fills this)

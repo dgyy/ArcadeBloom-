@@ -3,8 +3,7 @@
 ## Status
 
 **Code complete (issue #5); owner configuration required to go live.**
-This is the first-party Play-click measurement introduced in
-`GROWTH-AUTOMATION-PLAN.md` Phase 0 deliverable 2.
+This endpoint measures outbound Play clicks in aggregate.
 
 ## What was built
 

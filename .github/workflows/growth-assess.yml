@@ -1,7 +1,7 @@
 # Archived by ADR-0011: manual diagnostic use only; not part of listing publication.
 # growth-assess.yml — assess captured evidence with the model adapter.
 #
-# Backs issue #11 / GROWTH-AUTOMATION-PLAN.md Required workflows →
+# Backs issue #11.
 # growth-assess.yml. Consumes the evidence bundle produced by growth-capture
 # (#10) and calls GitHub Models through a provider-neutral adapter. The
 # adapter sanitizes the bundle, rejects prompt-injection attempts from the

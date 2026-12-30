@@ -1,6 +1,6 @@
 # post-deploy.yml — production health check + automatic rollback.
 #
-# Backs issue #14 / GROWTH-AUTOMATION-PLAN.md Required workflows →
+# Backs issue #14.
 # post-deploy.yml. Runs after Cloudflare deploys main. Verifies the live site,
 # and on failure restores the preceding Cloudflare deployment + opens a revert
 # PR. On success, releases the changed URLs to the distribution queue
