@@ -63373,4 +63373,156 @@ module.exports = [
         "releaseDate": "unknown",
         "featured": false
     },
+    {
+        "id": 3157,
+        "slug": "starship-rivals",
+        "name": "Starship Rivals",
+        "category": "strategy",
+        "tagline": "Build a 3D space warship from 289 parts and test it in automated fleet battles.",
+        "about": "Starship Rivals is a free 3D warship builder and space auto battler by Ant Games. Players assemble custom vessels across 30 hulls using 289 parts, then launch them into automated space combat to climb a 1000-place ladder. The game runs directly in the browser with no sign-up, no downloads, and no pay-to-win mechanics. The Ant Games site carries ads, and both English and Simplified Chinese versions are available.",
+        "howToPlay": "Pick a hull and fit weapons and defences, or start with Auto Design. Set your range and aim under Tactic, then press Fight to see how the ship fares.",
+        "keyFeatures": [
+            "3D warship builder with 289 parts and 30 hulls",
+            "Automated space combat battles",
+            "1000-place competitive ladder",
+            "Free to play in the browser with no sign-up or pay-to-win",
+            "English and Simplified Chinese interfaces"
+        ],
+        "screenshots": [],
+        "sourceName": "Ant Games",
+        "sourceUrl": "https://antgames.ai/play/warship-workshop/",
+        "licence": "proprietary",
+        "licenceStatus": "proprietary",
+        "sourceKey": "url:antgames.ai/play/warship-workshop/",
+        "tags": [
+            "sandbox",
+            "skill-based",
+            "experimental"
+        ],
+        "addedDate": "2026-12-02",
+        "releaseDate": "2026",
+        "featured": false,
+        "ai": {
+            "types": [
+                "ai-assisted"
+            ],
+            "note": "In its catalogue submission, Ant Games reports using Claude models extensively during development.",
+            "sourceUrl": "https://github.com/dgyy/ArcadeBloom-/pull/51",
+            "checkedDate": "2026-12-30"
+        }
+    },
+    {
+        "id": 3158,
+        "slug": "bridge-stress-test",
+        "name": "Bridge Stress Test",
+        "category": "simulation",
+        "tagline": "Build bridges with timber, rope, iron and steel across 60 railway puzzles.",
+        "about": "Bridge Stress Test is a free browser-based bridge-building physics simulation by Ant Games. Across 60 levels spanning 5 railway lines, players construct load-bearing spans out of timber, rope, iron, and steel. Live stress colours highlight weak joints under load, and slow-motion break replays show where a structure fails. It plays directly in the browser with no sign-up, no downloads, and no pay-to-win, supported by ads on antgames.ai.",
+        "howToPlay": "Choose a level on one of the 5 railway lines, place timber, rope, iron, and steel segments to connect the crossing, and run the train test while watching stress colours and slow-motion break replays to refine your bridge.",
+        "keyFeatures": [
+            "Four building materials: timber, rope, iron, and steel",
+            "60 levels spread across 5 railway lines",
+            "Live structural stress colours during tests",
+            "Slow-motion break replays to diagnose weak points",
+            "Free browser play with no sign-up or install"
+        ],
+        "screenshots": [],
+        "sourceName": "Ant Games",
+        "sourceUrl": "https://antgames.ai/play/bridge-stress-test/",
+        "licence": "proprietary",
+        "licenceStatus": "proprietary",
+        "sourceKey": "url:antgames.ai/play/bridge-stress-test/",
+        "tags": [
+            "physics",
+            "sandbox",
+            "brain-burner",
+            "skill-based"
+        ],
+        "addedDate": "2026-12-02",
+        "releaseDate": "2026",
+        "featured": false,
+        "ai": {
+            "types": [
+                "ai-assisted"
+            ],
+            "note": "In its catalogue submission, Ant Games reports using Claude models extensively during development.",
+            "sourceUrl": "https://github.com/dgyy/ArcadeBloom-/pull/51",
+            "checkedDate": "2026-12-30"
+        }
+    },
+    {
+        "id": 3159,
+        "slug": "scarecrow-smasher",
+        "name": "Scarecrow Smasher",
+        "category": "action",
+        "tagline": "Move to swing a chained iron ball through 8 enemy waves and the Scarecrow King.",
+        "about": "Scarecrow Smasher is a free move-only arena brawler by Ant Games. Rather than aiming or clicking attacks, players focus entirely on movement and momentum while their chained iron ball swings itself into oncoming enemies across 8 waves and the Scarecrow King boss. Runs feature 26 base cards and 10 escalating nights. The game loads directly in the browser with no sign-up, no downloads, and no pay-to-win, supported by ads on antgames.ai.",
+        "howToPlay": "Steer around the arena to swing the ball into groups of enemies. Pick upgrades between waves and defeat the Scarecrow King after the eighth wave to clear the night.",
+        "keyFeatures": [
+            "Move-only controls with a physics-driven swinging chained iron ball",
+            "Eight waves followed by the Scarecrow King",
+            "26 base cards and six unlockable cards",
+            "Free instant browser play with no sign-up or pay-to-win"
+        ],
+        "screenshots": [],
+        "sourceName": "Ant Games",
+        "sourceUrl": "https://antgames.ai/play/scarecrow-smasher/",
+        "licence": "proprietary",
+        "licenceStatus": "proprietary",
+        "sourceKey": "url:antgames.ai/play/scarecrow-smasher/",
+        "tags": [
+            "survival",
+            "quick-fix",
+            "skill-based"
+        ],
+        "addedDate": "2026-12-02",
+        "releaseDate": "2026",
+        "featured": false,
+        "ai": {
+            "types": [
+                "ai-assisted"
+            ],
+            "note": "In its catalogue submission, Ant Games reports using Claude models extensively during development.",
+            "sourceUrl": "https://github.com/dgyy/ArcadeBloom-/pull/51",
+            "checkedDate": "2026-12-30"
+        }
+    },
+    {
+        "id": 3160,
+        "slug": "star-against-the-dark",
+        "name": "Star Against the Dark",
+        "category": "action",
+        "tagline": "Line up orbiting worlds to fire beams through waves of enemies.",
+        "about": "Star Against the Dark is a free space survivor-like roguelite by Ant Games where orbiting worlds serve as your weapons. Positioning and orbital timing trigger alignment beams against waves of enemies across 5 epochs and 5 bosses, alongside a daily run and an endless mode. It runs directly in the browser with no sign-up, no install, and no pay-to-win, supported by ads on antgames.ai.",
+        "howToPlay": "Pilot your star through space while orbiting worlds strike nearby foes, line up orbital positions to trigger alignment beams, clear 5 epochs and 5 bosses, or compete in the daily run and endless mode.",
+        "keyFeatures": [
+            "Orbiting worlds act as your weapons with alignment beam synergies",
+            "5 epochs and 5 distinct bosses",
+            "Daily run and endless mode for replayability",
+            "Free browser play with no sign-up, download, or pay-to-win"
+        ],
+        "screenshots": [],
+        "sourceName": "Ant Games",
+        "sourceUrl": "https://antgames.ai/play/star-against-the-dark/",
+        "licence": "proprietary",
+        "licenceStatus": "proprietary",
+        "sourceKey": "url:antgames.ai/play/star-against-the-dark/",
+        "tags": [
+            "roguelike",
+            "survival",
+            "bullet-hell",
+            "skill-based"
+        ],
+        "addedDate": "2026-12-02",
+        "releaseDate": "2026",
+        "featured": false,
+        "ai": {
+            "types": [
+                "ai-assisted"
+            ],
+            "note": "In its catalogue submission, Ant Games reports using Claude models extensively during development.",
+            "sourceUrl": "https://github.com/dgyy/ArcadeBloom-/pull/51",
+            "checkedDate": "2026-12-30"
+        }
+    },
 ];
