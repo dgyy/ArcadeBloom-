@@ -16,6 +16,21 @@ module.exports = {
     locale: 'en',
     contactEmail: 'wkrealmadrid@hotmail.com',
 
+    aiGroups: {
+        'ai-gameplay': {
+            label: 'AI in play', style: 'play', title: 'AI in play',
+            description: 'A model responds, generates or judges as you play.',
+        },
+        'ai-assisted': {
+            label: 'AI-assisted', style: 'made', title: 'AI-assisted creation',
+            description: 'The creator used AI to help make code, images, text or sound.',
+        },
+        'ai-designated': {
+            label: 'Other AI games', style: 'general', title: 'Other AI games',
+            description: 'ArcadeBloom lists these as AI games. How each game uses AI is unspecified.',
+        },
+    },
+
     // The fixed 6 top-level categories. Order = nav order.
     // Each must reach >=20 seeded games before its landing page ships.
     categories: [
@@ -52,7 +67,7 @@ module.exports = {
             name: 'Racing & Sports',
             blurb: 'Speed, competition and athletic sim.',
             intro:
-                'Racing and sports games on the web tend to be lean and arcade-leaning rather than full simulations — quick to pick up, easy to drop. We keep racing and sports together because the browser catalog of each is small; splitting them would just create two thin pages. When the volume grows enough to justify it, this category will split into two.',
+                'Take a Formula car around Las Vegas, thread a snow tube through a line of gates or try a basketball shot with a single attempt. For a head-to-head race, look for multiplayer games. For a quieter challenge, pick a timed lap and see how much you can shave off your last run.',
         },
         {
             slug: 'simulation',
@@ -65,10 +80,11 @@ module.exports = {
 
     // Nav bar order. Categories are pulled in dynamically in templates.
     staticNav: [
+        { label: 'Discover', href: '/' },
         { label: 'Featured', href: '/featured/' },
-        { label: 'New', href: '/new/' },
-        { label: 'AI Games', href: '/ai-games/' },
-        { label: 'Submit a Game', href: '/submit/' },
+        { label: 'New games', href: '/new/' },
+        { label: 'AI games', href: '/ai-games/' },
+        { label: 'Play here', href: '/play/' },
     ],
 
     // Footer company links

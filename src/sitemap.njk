@@ -16,11 +16,11 @@ eleventyExcludeFromCollections: true
 {% endfor %}
 {% for game in games %}
   {% if game.sourceKey | isIndexable %}
-  <url><loc>{{ site.url }}/game/{{ game.slug }}/</loc></url>
+  <url><loc>{{ site.url }}/game/{{ game.slug }}/</loc>{% if gameLastmod[game.slug] %}<lastmod>{{ gameLastmod[game.slug] }}</lastmod>{% endif %}</url>
   {% if game | hostedPath %}<url><loc>{{ site.url }}{{ game | hostedPath }}</loc></url>{% endif %}
   {% endif %}
 {% endfor %}
-{% for collection in collections %}
+{% for collection in editorialCollections %}
   <url><loc>{{ site.url }}/collection/{{ collection.slug }}/</loc></url>
 {% endfor %}
 {% if (games | aiGames | indexableGames | length) >= site.minGamesPerTag %}

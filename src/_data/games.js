@@ -19,7 +19,7 @@
 //   addedDate     string   ISO date — when ArcadeBloom added it (drives /new/)
 //   releaseDate   string   year or ISO date — when the game itself shipped
 //   featured      boolean  editor pick (drives /featured/)
-//   ai            object?  types[], note, sourceUrl, checkedDate (creator disclosure)
+//   ai            object?  types: ['ai-designated'] alone, or disclosed types[] with note, sourceUrl, checkedDate
 //   directoryStatus string? listed (default) | draft | unlisted
 //
 // REMOVED vs legacy schema: plays, rating, image, gameUrl (per ADR-0001).
@@ -530,14 +530,13 @@ module.exports = [
         "slug": "cry-in-the-13th",
         "name": "Cry in The 13th",
         "category": "arcade",
-        "tagline": "A 2024 js13kGames entry by Diego Soria Rios — under 13KB of pure craft.",
-        "about": "A* Pathfinding for HTML5 Canvas Tutorial by Christer (McFunkypants) Kaitila Sprites Summer Plains by schwarnhild Sprites Enemy by BTL games Hide before the killer finds you and pray that he won't find your spot. A hide and seek game using Canvas. \n\nCry in The 13th was submitted to the js13kGames 2024 competition by Diego Soria Rios. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk.",
-        "howToPlay": "Cry in The 13th uses standard browser-game controls (keyboard, mouse, or touch). Open the game via the source link below to see the in-game instructions, as controls vary per entry.\n\nAs a js13k entry, expect a focused experience built around one core mechanic. Read the title screen for the specific objective and any special inputs.",
+        "tagline": "Pick a hiding spot before a killer finds your campsite.",
+        "about": "A camping trip on the thirteenth turns into a game of hide-and-seek in Diego Soria Rios’s Cry in The 13th. You can see where you want to hide, but your camper still has to walk there. A distant spot costs precious time.",
+        "howToPlay": "Click to start, then click a destination on the map. Wait for your camper to finish moving before choosing another spot. Try a short route first.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2024",
-            "Author: Diego Soria Rios",
-            "Competition-recognised entry"
+            "Point-and-click movement",
+            "A campsite on the thirteenth",
+            "A limited window to hide"
         ],
         "screenshots": [],
         "sourceName": "js13kGames",
@@ -547,10 +546,9 @@ module.exports = [
         "sourceKey": "js13k:2024:cry-in-the-13th",
         "tags": [
             "13kb",
-            "classic",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "survival",
+            "timing",
+            "quick-fix"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2024",
@@ -1110,14 +1108,13 @@ module.exports = [
         "slug": "wasteworld",
         "name": "WasteWorld",
         "category": "arcade",
-        "tagline": "A 2022 js13kGames entry by Olivér Sepsik — under 13KB of pure craft.",
-        "about": "You can use the following structure to create new Express routes or Socket.io connection handler. js13kgames.com Game Server Game server for the js13kGames Competition. Add contact@js13kgames.com games as collaborator to your Heroku WebApp. \n\nWasteWorld was submitted to the js13kGames 2022 competition by Olivér Sepsik. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk. Server category rules You can find the official sandbox server at https://github.com/js13kGames/js13kserver.",
-        "howToPlay": "You can use the following structure to create new Express routes or Socket.io connection handler. module.exports = { // Express route to /hello hello => (req, res) { ... The key and value size also counts into the limit!\n\nFor full controls and strategy tips, open the game via the source link below — the in-game title screen displays any additional bindings. As a js13k entry, expect a focused single-mechanic experience with a clear objective.",
+        "tagline": "Gather supplies with friends to restore a wasteland.",
+        "about": "Olivér Sepsik gives your group a shared goal in WasteWorld. To get the World Filtration System running, you’ll need to explore the landscape, gather resources and decide which supplies to spend on crafting along the way.",
+        "howToPlay": "Collect materials as you explore. Press E to open your inventory and compare your supplies with the crafting recipes. Press F to toggle your mask.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2022",
-            "Author: Olivér Sepsik",
-            "Competition-recognised entry"
+            "A shared filtration project",
+            "Crafting with scavenged materials",
+            "A mask you can put on or take off"
         ],
         "screenshots": [
             "/screenshots/wasteworld.jpg"
@@ -1129,10 +1126,8 @@ module.exports = [
         "sourceKey": "js13k:2022:wasteworld",
         "tags": [
             "13kb",
-            "classic",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "sandbox",
+            "multiplayer"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2022",
@@ -1436,14 +1431,13 @@ module.exports = [
         "slug": "floating",
         "name": "Floating",
         "category": "arcade",
-        "tagline": "A 2021 js13kGames entry by Ayoade David — under 13KB of pure craft.",
-        "about": "This is the game's production code, as it was submitted to the js13kGames competition. This is *not* the original source code of the game - unfortunately it was lost to time. \n\nFloating was submitted to the js13kGames 2021 competition by Ayoade David. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk.",
-        "howToPlay": "Floating uses standard browser-game controls (keyboard, mouse, or touch). Open the game via the source link below to see the in-game instructions, as controls vary per entry.\n\nAs a js13k entry, expect a focused experience built around one core mechanic. Read the title screen for the specific objective and any special inputs.",
+        "tagline": "Keep a satellite afloat with a single key or a touch.",
+        "about": "In Ayoade David’s Floating, the same input takes care of every rise. The tricky part is knowing when to let go. Watch the satellite’s power as you fly and compare your score with your best run.",
+        "howToPlay": "Hold a letter key on a keyboard or touch and hold the screen on mobile to float. Release to stop lifting, then try shorter presses for smaller adjustments.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2021",
-            "Author: Ayoade David",
-            "Competition-recognised entry"
+            "Single-key flight",
+            "Touch controls on mobile",
+            "Satellite power and high score displays"
         ],
         "screenshots": [
             "/screenshots/floating.jpg"
@@ -1455,10 +1449,9 @@ module.exports = [
         "sourceKey": "js13k:2021:floating",
         "tags": [
             "13kb",
-            "classic",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "timing",
+            "minimal",
+            "skill-based"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2021",
@@ -1995,14 +1988,13 @@ module.exports = [
         "slug": "catnfish",
         "name": "CatNFish",
         "category": "arcade",
-        "tagline": "A 2025 js13kGames entry by smhaaker — under 13KB of pure craft.",
-        "about": "(thanks ai) run node build.js to: combine js into a single bundle minify a bunch of stuff play with file to increase difficulty / speed / maze weight If i wanted to do more: increase more difficulty between levels. increase enemy speed, maze weight if you want any of the tools to generate sprites, I saved it somewhere. cat game thing for js13k just open index.html. \n\nCatNFish was submitted to the js13kGames 2025 competition by smhaaker. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk. will minify later Experiment for js13k game contest.",
-        "howToPlay": "CatNFish uses standard browser-game controls (keyboard, mouse, or touch). Open the game via the source link below to see the in-game instructions, as controls vary per entry.\n\nAs a js13k entry, expect a focused experience built around one core mechanic. Read the title screen for the specific objective and any special inputs.",
+        "tagline": "Find the fish, then look for a yellow wall to escape.",
+        "about": "In CatNFish by smhaaker, finding your meal is only half the trip. You still need to lead the cat out through a yellow section of the outer wall. The exit room changes, so a familiar route can take you the wrong way.",
+        "howToPlay": "Use the arrow keys to move between rooms. Pick up the fish, then check the outside edges of rooms for a yellow wall. Cross it without getting caught.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2025",
-            "Author: smhaaker",
-            "Competition-recognised entry"
+            "A fish to collect before escaping",
+            "A randomly chosen exit room",
+            "Pixel-art characters"
         ],
         "screenshots": [],
         "sourceName": "js13kGames",
@@ -2012,10 +2004,9 @@ module.exports = [
         "sourceKey": "js13k:2025:catnfish",
         "tags": [
             "13kb",
-            "classic",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "survival",
+            "retro",
+            "quick-fix"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2025",
@@ -2119,15 +2110,13 @@ module.exports = [
         "slug": "m13e",
         "name": "M13E",
         "category": "arcade",
-        "tagline": "A 2024 js13kGames entry by AndreiO — under 13KB of pure craft.",
-        "about": "Each level gives you **13 seconds** to: The further you go, the more coins and obstacles you’ll face, but you’ll always be racing against that 13-second timer. Welcome to **M13E**, a compact yet thrilling game crafted for the js13kGames 2024 competition! This year's theme, **Triskaidekaphobia** (the fear of the number 13), inspired me to create a maze game with a unique twist. \n\nM13E was submitted to the js13kGames 2024 competition by AndreiO. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk. Open `dist/index.html` in your web browser to start the game.",
-        "howToPlay": "M13E uses standard browser-game controls (keyboard, mouse, or touch). Open the game via the source link below to see the in-game instructions, as controls vary per entry.\n\nAs a js13k entry, expect a focused experience built around one core mechanic. Read the title screen for the specific objective and any special inputs.",
+        "tagline": "Find the maze exit in thirteen seconds, with coins along the way.",
+        "about": "AndreiO gives you thirteen seconds for every maze in M13E. Later levels pack in more coins and obstacles without adding time. A portal can take you through a wall, turning what looks like a dead end into a shortcut.",
+        "howToPlay": "Use the arrow keys to steer around lava. Look for the exit first, then take coin detours if the timer allows. Press Space to restart after a loss.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2024",
-            "Author: AndreiO",
-            "Competition-recognised entry",
-            "This year's theme"
+            "A fresh thirteen-second clock per level",
+            "Portals through maze walls",
+            "Coin routes around lava traps"
         ],
         "screenshots": [],
         "sourceName": "js13kGames",
@@ -2137,10 +2126,9 @@ module.exports = [
         "sourceKey": "js13k:2024:m13e",
         "tags": [
             "13kb",
-            "classic",
+            "timing",
             "quick-fix",
-            "experimental",
-            "physics"
+            "skill-based"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2024",
@@ -2274,14 +2262,13 @@ module.exports = [
         "slug": "the-sixth-prime",
         "name": "The Sixth Prime",
         "category": "arcade",
-        "tagline": "A 2024 js13kGames entry by Zachary Rankin, David Fagan et al — under 13KB of pure craft.",
-        "about": "Start the development server and go to http://localhost:40001 in your browser. To build the project, run: This will build and bundle the project into the `build/zipped/thirteen.zip` file. You can see this in the output of the build script, for example: This means the package is 3326 bytes, which is 24.98% of the 13kb limit. \n\nThe Sixth Prime was submitted to the js13kGames 2024 competition by Zachary Rankin, David Fagan et al. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk. To lint the project, run: This will run prettier and eslint to make sure everything stays shiny.",
-        "howToPlay": "The Sixth Prime uses standard browser-game controls (keyboard, mouse, or touch). Open the game via the source link below to see the in-game instructions, as controls vary per entry.\n\nAs a js13k entry, expect a focused experience built around one core mechanic. Read the title screen for the specific objective and any special inputs.",
+        "tagline": "Command three warriors and fight through skeletons to free a demon king.",
+        "about": "The demon king is counting on you to break him out. In The Sixth Prime, Zachary Rankin, David Fagan, Joshua Keyes and Andrew Dang put you in charge of three warriors. Switch between them to fight through the skeletons on the way to level thirteen.",
+        "howToPlay": "Press 1, 2 or 3 to select a warrior. Click the map to direct the selected fighter and press Q to use the 13k ability. Fight your way to level thirteen.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2024",
-            "Author: Zachary Rankin, David Fagan et al",
-            "Competition-recognised entry"
+            "Three warriors with individual selection keys",
+            "A special ability on Q",
+            "A thirteen-level rescue mission"
         ],
         "screenshots": [],
         "sourceName": "js13kGames",
@@ -2291,10 +2278,8 @@ module.exports = [
         "sourceKey": "js13k:2024:the-sixth-prime",
         "tags": [
             "13kb",
-            "classic",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "rts",
+            "skill-based"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2024",
@@ -2337,14 +2322,13 @@ module.exports = [
         "slug": "dont-step-on-thirteen",
         "name": "Dont step on thirteen",
         "category": "arcade",
-        "tagline": "A 2024 js13kGames entry by Daivan Trinh and Håkan Einarsson — under 13KB of pure craft.",
-        "about": "When you do changes in your `src` folder, just `f5` the broswer and you should see the changes. When you are done You should see a dist.zip file in the dist folder. \n\nDont step on thirteen was submitted to the js13kGames 2024 competition by Daivan Trinh and Håkan Einarsson. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk.",
-        "howToPlay": "Dont step on thirteen uses standard browser-game controls (keyboard, mouse, or touch). Open the game via the source link below to see the in-game instructions, as controls vary per entry.\n\nAs a js13k entry, expect a focused experience built around one core mechanic. Read the title screen for the specific objective and any special inputs.",
+        "tagline": "Steer a ship past two laser lines to collect stars.",
+        "about": "Daivan Trinh and Håkan Einarsson turn a pair of coordinates into a flight hazard. Lasers threaten your ship wherever either axis reads thirteen. On the way to each star, check the row and column you’ll enter next.",
+        "howToPlay": "Press Enter to start. Steer with the arrow keys and use Space to boost. Line up a clear run toward a star before accelerating.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2024",
-            "Author: Daivan Trinh and Håkan Einarsson",
-            "Competition-recognised entry"
+            "Star collecting on a grid",
+            "Laser danger on both axes",
+            "A keyboard booster"
         ],
         "screenshots": [],
         "sourceName": "js13kGames",
@@ -2354,10 +2338,9 @@ module.exports = [
         "sourceKey": "js13k:2024:dont-step-on-thirteen",
         "tags": [
             "13kb",
-            "classic",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "timing",
+            "skill-based",
+            "quick-fix"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2024",
@@ -2461,14 +2444,13 @@ module.exports = [
         "slug": "one-guard",
         "name": "One Guard",
         "category": "arcade",
-        "tagline": "A 2023 js13kGames entry by Alpine Games — under 13KB of pure craft.",
-        "about": "Click to start, reset, and shoot Press \"m\" to toggle mute Basic > A slow moving enemy Superfast > Faster green enemy Megafast > Twice as fast red enemy More Arrows > 5 more arrows for every following round Arrow Speed > Faster arrows Bow Speed > Less cooldown between firing arrows Thank you for playing! A 13th century tower defense game, set before the invention of the balloon in 1824. You are the one and only guard protecting the largest defense tower. \n\nOne Guard was submitted to the js13kGames 2023 competition by Alpine Games. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk. Nothing much happens here so you took the job.",
-        "howToPlay": "One Guard uses standard browser-game controls (keyboard, mouse, or touch). Open the game via the source link below to see the in-game instructions, as controls vary per entry.\n\nAs a js13k entry, expect a focused experience built around one core mechanic. Read the title screen for the specific objective and any special inputs.",
+        "tagline": "Defend a tower with a bow and a limited supply of arrows.",
+        "about": "The guard in Alpine Games’ One Guard took the job for the peace and quiet. Now a rival kingdom is attacking. When a fast red enemy overtakes a slower target, you have to decide which one gets your next arrow.",
+        "howToPlay": "Click to start and click to shoot. Watch for the faster green and red enemies. When offered an upgrade, choose faster arrows for shorter flight times or a quicker bow for less waiting between shots.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2023",
-            "Author: Alpine Games",
-            "Competition-recognised entry"
+            "Three enemy speeds",
+            "Separate upgrades for arrow speed and firing rate",
+            "An ammunition upgrade that adds five arrows to each later round"
         ],
         "screenshots": [
             "/screenshots/one-guard.jpg"
@@ -2480,10 +2462,9 @@ module.exports = [
         "sourceKey": "js13k:2023:one-guard",
         "tags": [
             "13kb",
-            "classic",
-            "quick-fix",
-            "minimal",
-            "physics"
+            "tower-defense",
+            "shooter",
+            "skill-based"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2023",
@@ -2692,14 +2673,13 @@ module.exports = [
         "slug": "sails",
         "name": "Sails!",
         "category": "arcade",
-        "tagline": "A 2023 js13kGames entry by Feenposhleen — under 13KB of pure craft.",
-        "about": "This game is a submission to the 2023 edition of the js13k competition. You are an aspiring trader, fighting against the clock to make sweet, sweet deals. The final artifact is a single `index.html` that has everything built in. \n\nSails! was submitted to the js13kGames 2023 competition by Feenposhleen. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk. Bundling and processing simply consists of concatenating all the .js files in `/src` (hence the naming of those), running the result through Closure Compiler, and then inserting the resulting code into the template file at the root of the project along with the CSS.",
-        "howToPlay": "Sails! uses standard browser-game controls (keyboard, mouse, or touch). Open the game via the source link below to see the in-game instructions, as controls vary per entry.\n\nAs a js13k entry, expect a focused experience built around one core mechanic. Read the title screen for the specific objective and any special inputs.",
+        "tagline": "Trade cargo between ports to pay off your debt.",
+        "about": "In Sails! by Feenposhleen, a low price is only half a good deal. You need to find a buyer willing to pay more for the cargo. Out at sea, a passing trader might even offer to swap goods with you.",
+        "howToPlay": "Steer with WASD. Press E at the trade prompt, use WASD to choose goods and quantities, then confirm with E. Close the menu with Q and sail to another port to compare prices.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2023",
-            "Author: Feenposhleen",
-            "Competition-recognised entry"
+            "Port markets with different prices",
+            "Cargo swaps with traders at sea",
+            "A debt to clear through trading profits"
         ],
         "screenshots": [
             "/screenshots/sails.jpg"
@@ -2711,10 +2691,8 @@ module.exports = [
         "sourceKey": "js13k:2023:sails",
         "tags": [
             "13kb",
-            "classic",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "sandbox",
+            "brain-burner"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2023",
@@ -3511,15 +3489,13 @@ module.exports = [
         "slug": "backshooter",
         "name": "Backshooter",
         "category": "arcade",
-        "tagline": "A 2019 js13kGames entry by Emre Guneyler — under 13KB of pure craft.",
-        "about": "How to make a jumping 2D Platformer in vanilla JS To follow along see Setting Up The Workflow. Setting Up The Workflow How to render 3d in 2d canvas js1k demo the making of flatuicolors.com color palette platformer physics markdown anchor link \n\nBackshooter was submitted to the js13kGames 2019 competition by Emre Guneyler. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk.",
-        "howToPlay": "Backshooter uses standard browser-game controls (keyboard, mouse, or touch). Open the game via the source link below to see the in-game instructions, as controls vary per entry.\n\nAs a js13k entry, expect a focused experience built around one core mechanic. Read the title screen for the specific objective and any special inputs.",
+        "tagline": "Time a jump boost and flip gravity to get past spikes.",
+        "about": "The down arrow does two jobs in Emre Guneyler’s Backshooter. Hold it to keep a jump low, then let go for extra lift. Highlighted areas give you another way around the spikes by letting you change which way you fall.",
+        "howToPlay": "Move with Left and Right. Hold Down to limit your jump and release it when you need the boost. Press Up in a highlighted area to change gravity and head for the goal.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2019",
-            "Author: Emre Guneyler",
-            "Competition-recognised entry",
-            "Setting Up The Workflow How to render 3d in 2d canvas js1k demo the making of fl"
+            "Jump height controlled by holding and releasing Down",
+            "Marked zones for gravity changes",
+            "Spike-lined platform routes"
         ],
         "screenshots": [
             "/screenshots/backshooter.jpg"
@@ -3531,10 +3507,9 @@ module.exports = [
         "sourceKey": "js13k:2019:backshooter",
         "tags": [
             "13kb",
-            "classic",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "platformer",
+            "physics",
+            "timing"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2019",
@@ -3576,14 +3551,13 @@ module.exports = [
         "slug": "bring-the-number-back",
         "name": "Bring The Number Back",
         "category": "arcade",
-        "tagline": "A 2019 js13kGames entry by Sergey Chernykh — under 13KB of pure craft.",
-        "about": "Then you both score the opponent's guess and try to guess the opponent's number in turns. The challenge though is that it's an entry for the 2019 Js13kGames coding competition and hence has to be under 13 kb. The game is yet another implementation of the good old Bulls'&'Cows. \n\nBring The Number Back was submitted to the js13kGames 2019 competition by Sergey Chernykh. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk. You and Robot make a four-digit number with no digit duplication.",
-        "howToPlay": "Bring The Number Back uses standard browser-game controls (keyboard, mouse, or touch). Open the game via the source link below to see the in-game instructions, as controls vary per entry.\n\nAs a js13k entry, expect a focused experience built around one core mechanic. Read the title screen for the specific objective and any special inputs.",
+        "tagline": "Crack a robot’s four-digit code before it solves yours.",
+        "about": "Sergey Chernykh’s Bring The Number Back makes you both a codebreaker and a scorekeeper. You and the robot each choose four distinct digits in secret. On your turn, every guess tests two ideas at once. Which digits belong in the code, and which are already in place?",
+        "howToPlay": "Press Space to start. Type four different digits and press Enter to submit. Score the robot’s guesses by counting all matching digits first, then exact positions. If your code is 1234 and the robot guesses 1325, enter 31. Three digits match, but only the 1 is in the right place.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2019",
-            "Author: Sergey Chernykh",
-            "Competition-recognised entry"
+            "Alternating guesses against a robot",
+            "Two clues per guess",
+            "Left and Right move between input positions"
         ],
         "screenshots": [
             "/screenshots/bring-the-number-back.jpg"
@@ -3595,10 +3569,8 @@ module.exports = [
         "sourceKey": "js13k:2019:bring-the-number-back",
         "tags": [
             "13kb",
-            "classic",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "turn-based",
+            "brain-burner"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2019",
@@ -8186,9 +8158,9 @@ module.exports = [
         "slug": "knight-dreams",
         "name": "Knight Dreams",
         "category": "arcade",
-        "tagline": "A 2023 js13kGames entry by Jani Nykänen — under 13KB of pure craft.",
-        "about": "Knights Dreams (yes I know the title is dumb, I just couldn't come up with a better title that was short enough to fit the space I had reserved for it) is a tiny arcade endless runner action game that was made for js13k competition (2023). You can play it here: https://js13kgames.com/entries/knight-dreams (I'm guessing the url, it might be incorrect, in that case look for the game manually). So, whatever you are going to do this with this code, please don't take any inspiration... \n\nKnight Dreams was submitted to the js13kGames 2023 competition by Jani Nykänen. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk. If you just want to make changes to the code, running `tsc` on the root is sufficient.",
-        "howToPlay": "Knights Dreams (yes I know the title is dumb, I just couldn't come up with a better title that was short enough to fit the space I had reserved for it) is a tiny arcade endless runner action game that was made for js13k competition (2023).\n\nFor full controls and strategy tips, open the game via the source link below — the in-game title screen displays any additional bindings. As a js13k entry, expect a focused single-mechanic experience with a clear objective.",
+        "tagline": "Run across floating islands with a lance in hand.",
+        "about": "Jani Nykänen built Knight Dreams for the 2023 js13kGames competition. The entire endless runner fits in 13 kilobytes, from the clouds above the floating platforms to the oversized lance the knight carries.",
+        "howToPlay": "Keep the knight moving across the platforms for as long as you can. Check the title screen for controls before your first run.",
         "keyFeatures": [
             "Built in under 13 kilobytes (code, art, audio)",
             "Submitted to js13kGames 2023",
@@ -8777,15 +8749,14 @@ module.exports = [
         "slug": "orbital-golfing",
         "name": "Orbital Golfing",
         "category": "arcade",
-        "tagline": "A 2021 js13kGames entry by Benjamin Brown — under 13KB of pure craft.",
-        "about": "You can use the following structure to create new Express routes or Socket.io connection handler. Entry for the 2021 https://js13kgames.com/ competition, Server category. js13kgames.com Game Server Game server for the js13kGames Competition. \n\nOrbital Golfing was submitted to the js13kGames 2021 competition by Benjamin Brown. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk. Add contact@js13kgames.com games as collaborator to your Heroku WebApp.",
-        "howToPlay": "You can use the following structure to create new Express routes or Socket.io connection handler. module.exports = { // Express route to /hello hello => (req, res) { ... The key and value size also counts into the limit!\n\nFor full controls and strategy tips, open the game via the source link below — the in-game title screen displays any additional bindings. As a js13k entry, expect a focused single-mechanic experience with a clear objective.",
+        "tagline": "Bend a golf shot around planets and let gravity do the work.",
+        "about": "In Benjamin Brown’s Orbital Golfing, you launch your character toward the hole. Each planet pulls the shot off its initial line. Up to four players can share a lobby, and some holes offer a tempting detour through a coin.",
+        "howToPlay": "Aim to one side of a planet and watch how far gravity bends your path. Collect a coin to stop moving and cut your stroke count before aiming again.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2021",
-            "Author: Benjamin Brown",
-            "Competition-recognised entry",
-            "This is a multiplayer golfing game where the obstacles are planets and gravity i"
+            "Planetary gravity shapes each shot",
+            "Coins act as brakes and save strokes",
+            "Lobbies for up to four players",
+            "Desktop and mobile play"
         ],
         "screenshots": [
             "/screenshots/orbital-golfing.jpg"
@@ -8797,10 +8768,9 @@ module.exports = [
         "sourceKey": "js13k:2021:orbital-golfing",
         "tags": [
             "13kb",
-            "skill-based",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "physics",
+            "sports",
+            "multiplayer"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2021",
@@ -9866,14 +9836,13 @@ module.exports = [
         "slug": "beat-bricks",
         "name": "Beat Bricks",
         "category": "arcade",
-        "tagline": "A 2019 js13kGames entry by Keith Karnage — under 13KB of pure craft.",
-        "about": "You can use the following structure to create new Express routes or Socket.io connection handler. js13kgames.com Game Server Game server for the js13kGames Competition. Add contact@js13kgames.com games as collaborator to your Heroku WebApp. \n\nBeat Bricks was submitted to the js13kGames 2019 competition by Keith Karnage. It earned competition recognition. Like every js13k entry, the entire game — code, art, and audio — fits in 13 kilobytes, a constraint that rewards focused, clever design over bulk. Server category rules You can find the official sandbox server at https://github.com/js13kGames/js13kserver.",
-        "howToPlay": "You can use the following structure to create new Express routes or Socket.io connection handler. module.exports = { // Express route to /hello hello => (req, res) { ... The key and value size also counts into the limit!\n\nFor full controls and strategy tips, open the game via the source link below — the in-game title screen displays any additional bindings. As a js13k entry, expect a focused single-mechanic experience with a clear objective.",
+        "tagline": "Keep the ball in play and tap to the beat for stronger shots.",
+        "about": "Beat Bricks pairs a brick breaker with a rhythm game. In Keith Karnage’s entry, following the ball is only half the challenge. While you steer the paddle under each rebound, listen for the beat to power up your next shot.",
+        "howToPlay": "Move the paddle with your mouse or finger to catch the ball. Tap in time with the music to give your shots more power.",
         "keyFeatures": [
-            "Built in under 13 kilobytes (code, art, audio)",
-            "Submitted to js13kGames 2019",
-            "Author: Keith Karnage",
-            "Competition-recognised entry"
+            "Mouse and touch controls",
+            "Rhythm timing boosts shot power",
+            "Three tapping patterns"
         ],
         "screenshots": [
             "/screenshots/beat-bricks.jpg"
@@ -9885,10 +9854,9 @@ module.exports = [
         "sourceKey": "js13k:2019:beat-bricks",
         "tags": [
             "13kb",
-            "skill-based",
-            "quick-fix",
-            "experimental",
-            "physics"
+            "rhythm",
+            "timing",
+            "skill-based"
         ],
         "addedDate": "2026-07-08",
         "releaseDate": "2019",
@@ -63375,14 +63343,44 @@ module.exports = [
             "checkedDate": "2026-10-22"
         }
     },
+    ...require('./december-web-games'),
     {
-        "id": 3068,
-        "slug": "warship-workshop",
-        "name": "Warship Workshop",
+        "id": 3156,
+        "slug": "hiddeno",
+        "name": "HiddenO",
+        "category": "puzzle",
+        "tagline": "Pick O or X, then guess how many players picked O, including you.",
+        "about": "HiddenO is a browser party game from Foreducator for 3–12 friends. In a round, a yes-or-no prompt such as whether you would swap seats to sit by the window asks for two decisions: what you would do, and what you think the group will do. The reveal shows how many chose yes without displaying each person's vote directly to the others. The basic game is free and supports English and Korean; the host signs in to use member-only secret themes.",
+        "howToPlay": "Create a room and send the invite link to your friends. Use a mouse or touch to choose O (yes) or X (no), then guess how many picked O, including yourself. If you want to see the flow before your group arrives, try the practice room with bots.",
+        "keyFeatures": [
+            "Live rooms for 3–12 people",
+            "Separate personal vote and group prediction",
+            "Browser play without signup for the basic game",
+            "English and Korean interface and prompts"
+        ],
+        "screenshots": [],
+        "sourceName": "Foreducator",
+        "sourceUrl": "https://www.hiddeno.com/en",
+        "licence": "NOASSERTION",
+        "licenceStatus": "noassertion",
+        "sourceKey": "url:hiddeno.com/",
+        "tags": [
+            "text-based",
+            "multiplayer",
+            "minimal"
+        ],
+        "addedDate": "2026-12-08",
+        "releaseDate": "unknown",
+        "featured": false
+    },
+    {
+        "id": 3157,
+        "slug": "starship-rivals",
+        "name": "Starship Rivals",
         "category": "strategy",
         "tagline": "Build a 3D space warship from 289 parts and test it in automated fleet battles.",
-        "about": "Warship Workshop is a free 3D warship builder and space auto battler by Ant Games. Players assemble custom vessels across 30 hulls using 289 parts, then launch them into automated space combat to climb a 1000-place ladder. The game runs directly in the browser with no sign-up, no downloads, and no pay-to-win mechanics. The Ant Games site carries ads, and both English and Simplified Chinese versions are available.",
-        "howToPlay": "Open the game in a WebGL2-capable browser, pick a hull, place parts onto your warship in the 3D builder, and start a battle to watch your design fight automatically and advance up the 1000-place ladder.",
+        "about": "Starship Rivals is a free 3D warship builder and space auto battler by Ant Games. Players assemble custom vessels across 30 hulls using 289 parts, then launch them into automated space combat to climb a 1000-place ladder. The game runs directly in the browser with no sign-up, no downloads, and no pay-to-win mechanics. The Ant Games site carries ads, and both English and Simplified Chinese versions are available.",
+        "howToPlay": "Pick a hull and fit weapons and defences, or start with Auto Design. Set your range and aim under Tactic, then press Fight to see how the ship fares.",
         "keyFeatures": [
             "3D warship builder with 289 parts and 30 hulls",
             "Automated space combat battles",
@@ -63397,7 +63395,6 @@ module.exports = [
         "licenceStatus": "proprietary",
         "sourceKey": "url:antgames.ai/play/warship-workshop/",
         "tags": [
-            "rts",
             "sandbox",
             "skill-based",
             "experimental"
@@ -63409,17 +63406,17 @@ module.exports = [
             "types": [
                 "ai-assisted"
             ],
-            "note": "Created by Ant Games with heavy AI assistance using Claude models. Battles run in-browser without live LLM gameplay; antgames.ai carries ads.",
-            "sourceUrl": "https://antgames.ai/",
-            "checkedDate": "2026-12-02"
+            "note": "In its catalogue submission, Ant Games reports using Claude models extensively during development.",
+            "sourceUrl": "https://github.com/dgyy/ArcadeBloom-/pull/51",
+            "checkedDate": "2026-12-30"
         }
     },
     {
-        "id": 3069,
+        "id": 3158,
         "slug": "bridge-stress-test",
         "name": "Bridge Stress Test",
         "category": "simulation",
-        "tagline": "Build railway bridges with timber, rope, iron and steel across 60 physics levels.",
+        "tagline": "Build bridges with timber, rope, iron and steel across 60 railway puzzles.",
         "about": "Bridge Stress Test is a free browser-based bridge-building physics simulation by Ant Games. Across 60 levels spanning 5 railway lines, players construct load-bearing spans out of timber, rope, iron, and steel. Live stress colours highlight weak joints under load, and slow-motion break replays show where a structure fails. It plays directly in the browser with no sign-up, no downloads, and no pay-to-win, supported by ads on antgames.ai.",
         "howToPlay": "Choose a level on one of the 5 railway lines, place timber, rope, iron, and steel segments to connect the crossing, and run the train test while watching stress colours and slow-motion break replays to refine your bridge.",
         "keyFeatures": [
@@ -63448,23 +63445,23 @@ module.exports = [
             "types": [
                 "ai-assisted"
             ],
-            "note": "Created by Ant Games with heavy AI assistance using Claude models. Physics simulation runs locally in the browser; antgames.ai carries ads.",
-            "sourceUrl": "https://antgames.ai/",
-            "checkedDate": "2026-12-02"
+            "note": "In its catalogue submission, Ant Games reports using Claude models extensively during development.",
+            "sourceUrl": "https://github.com/dgyy/ArcadeBloom-/pull/51",
+            "checkedDate": "2026-12-30"
         }
     },
     {
-        "id": 3070,
+        "id": 3159,
         "slug": "scarecrow-smasher",
         "name": "Scarecrow Smasher",
         "category": "action",
         "tagline": "Move to swing a chained iron ball through 8 enemy waves and the Scarecrow King.",
-        "about": "Scarecrow Smasher is a free move-only arena brawler by Ant Games. Rather than aiming or clicking attacks, players focus entirely on movement and momentum while their chained iron ball swings itself into oncoming enemies across 8 waves and the Scarecrow King boss. Runs feature 26 cards and 10 escalating nights. The game loads directly in the browser with no sign-up, no downloads, and no pay-to-win, supported by ads on antgames.ai.",
-        "howToPlay": "Steer your character around the arena so the chained iron ball builds momentum and swings into enemies, pick from 26 cards between waves, and survive 8 waves plus the Scarecrow King across 10 nights.",
+        "about": "Scarecrow Smasher is a free move-only arena brawler by Ant Games. Rather than aiming or clicking attacks, players focus entirely on movement and momentum while their chained iron ball swings itself into oncoming enemies across 8 waves and the Scarecrow King boss. Runs feature 26 base cards and 10 escalating nights. The game loads directly in the browser with no sign-up, no downloads, and no pay-to-win, supported by ads on antgames.ai.",
+        "howToPlay": "Steer around the arena to swing the ball into groups of enemies. Pick upgrades between waves and defeat the Scarecrow King after the eighth wave to clear the night.",
         "keyFeatures": [
             "Move-only controls with a physics-driven swinging chained iron ball",
-            "8 waves culminating in the Scarecrow King boss",
-            "26 cards to shape your build across 10 nights",
+            "Eight waves followed by the Scarecrow King",
+            "26 base cards and six unlockable cards",
             "Free instant browser play with no sign-up or pay-to-win"
         ],
         "screenshots": [],
@@ -63475,7 +63472,6 @@ module.exports = [
         "sourceKey": "url:antgames.ai/play/scarecrow-smasher/",
         "tags": [
             "survival",
-            "card-game",
             "quick-fix",
             "skill-based"
         ],
@@ -63486,17 +63482,17 @@ module.exports = [
             "types": [
                 "ai-assisted"
             ],
-            "note": "Created by Ant Games with heavy AI assistance using Claude models. Gameplay runs locally in the browser without live LLM calls; antgames.ai carries ads.",
-            "sourceUrl": "https://antgames.ai/",
-            "checkedDate": "2026-12-02"
+            "note": "In its catalogue submission, Ant Games reports using Claude models extensively during development.",
+            "sourceUrl": "https://github.com/dgyy/ArcadeBloom-/pull/51",
+            "checkedDate": "2026-12-30"
         }
     },
     {
-        "id": 3071,
+        "id": 3160,
         "slug": "star-against-the-dark",
         "name": "Star Against the Dark",
         "category": "action",
-        "tagline": "Wield orbiting worlds and alignment beams in a free space survivor-like roguelite.",
+        "tagline": "Line up orbiting worlds to fire beams through waves of enemies.",
         "about": "Star Against the Dark is a free space survivor-like roguelite by Ant Games where orbiting worlds serve as your weapons. Positioning and orbital timing trigger alignment beams against waves of enemies across 5 epochs and 5 bosses, alongside a daily run and an endless mode. It runs directly in the browser with no sign-up, no install, and no pay-to-win, supported by ads on antgames.ai.",
         "howToPlay": "Pilot your star through space while orbiting worlds strike nearby foes, line up orbital positions to trigger alignment beams, clear 5 epochs and 5 bosses, or compete in the daily run and endless mode.",
         "keyFeatures": [
@@ -63524,9 +63520,9 @@ module.exports = [
             "types": [
                 "ai-assisted"
             ],
-            "note": "Created by Ant Games with heavy AI assistance using Claude models. Gameplay runs locally in the browser without live LLM calls; antgames.ai carries ads.",
-            "sourceUrl": "https://antgames.ai/",
-            "checkedDate": "2026-12-02"
+            "note": "In its catalogue submission, Ant Games reports using Claude models extensively during development.",
+            "sourceUrl": "https://github.com/dgyy/ArcadeBloom-/pull/51",
+            "checkedDate": "2026-12-30"
         }
-    }
+    },
 ];
