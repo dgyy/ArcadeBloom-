@@ -1,3 +1,12 @@
+/* Match placement() in side-ads.js: 12px edge + 160px unit + 28px gap per side. */
+@media (min-width: 1440px) {
+    #main > :is(.home-shell, .game-shell, .directory-page),
+    .arcade-page .nav-shell > .home-nav,
+    .arcade-page footer > div {
+        max-width: calc(100% - 400px);
+    }
+}
+
 .game-side-ad {
     position: fixed;
     top: 110px;
