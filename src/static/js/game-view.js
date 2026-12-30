@@ -11,9 +11,19 @@ if (document.referrer) {
 // The primary link works without JS. Only repeat it after scrolling past it.
 const dock = document.querySelector('.game-dock');
 if ('IntersectionObserver' in window) {
-    new IntersectionObserver(([entry]) => {
-        dock.hidden = entry.boundingClientRect.bottom > 0;
-    }).observe(document.querySelector('.game-action'));
+    const action = document.querySelector('.game-action');
+    const banner = document.querySelector('#game-inline-ad');
+    let pastAction = false;
+    let nearBanner = false;
+    const observer = new IntersectionObserver(entries => {
+        for (const entry of entries) {
+            if (entry.target === action) pastAction = entry.boundingClientRect.bottom <= 0;
+            if (entry.target === banner) nearBanner = entry.isIntersecting;
+        }
+        dock.hidden = !pastAction || nearBanner;
+    }, { rootMargin: '0px 0px 48px' });
+    observer.observe(action);
+    if (banner) observer.observe(banner);
 }
 
 if (window.HTMLDialogElement && document.querySelector('.game-shots')) {

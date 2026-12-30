@@ -1,16 +1,42 @@
-/* Match placement() in side-ads.js: 12px edge + 160px unit + 28px gap per side. */
-@media (min-width: 1440px) {
+/* Allow a 12px outer edge and 28px gap in addition to the ad width. */
+@media (min-width: 1024px) and (width < 1280px) {
     #main > :is(.home-shell, .game-shell, .directory-page),
-    .arcade-page .nav-shell > .home-nav,
-    .arcade-page footer > div {
-        max-width: calc(100% - 400px);
+    body.arcade-page :is(.nav-shell, footer) > div {
+        width: calc(96% - 160px);
+        margin-inline: 4% 160px;
     }
+    .arcade-page .home-nav { gap: 12px; }
+    .arcade-page .home-nav__links { margin-left: 0; gap: 12px; }
+    .arcade-page .home-nav__search { width: 22%; }
+    #main > .reading-page { margin-inline: auto 160px; }
+}
+@media (min-width: 1280px) {
+    .arcade-page { --rail-margin: 160px; }
+    #main > :is(.home-shell, .game-shell, .directory-page),
+    body.arcade-page :is(.nav-shell, footer) > div {
+        max-width: calc(100% - 2 * var(--rail-margin));
+    }
+    body.arcade-page:has(#main > .reading-page) footer > div { max-width: 780px; }
+}
+@media (min-width: 1440px) {
+    .arcade-page { --rail-margin: 200px; }
+}
+
+#game-inline-ad {
+    margin-block: 40px;
+    text-align: center;
+}
+#game-inline-ad .adsbygoogle {
+    display: block;
+    width: 100%;
+    min-height: 90px;
+    margin-top: 8px;
 }
 
 .game-side-ad {
     position: fixed;
     top: 110px;
-    width: 160px;
+    width: var(--ad-width);
     display: flex;
     flex-direction: column;
     gap: 8px;
@@ -29,7 +55,7 @@
 }
 .game-side-ad .adsbygoogle {
     display: inline-block;
-    width: 160px;
+    width: var(--ad-width);
     height: 600px;
     min-height: 600px;
     flex: none;

@@ -46,12 +46,10 @@
           (asset_version is a build timestamp; see .eleventy.js). ---- #}
     <link rel="stylesheet" href="/css/styles.css?v={{ asset_version }}">
 
-    {# ---- Google AdSense side rails ----
-       Content pages create two labelled rails only on wide desktops.
-       Ad-free utility/legal pages override this block to empty. #}
+    {# Utility and legal pages override this block to opt out of advertising. #}
     {% block adsense %}
     <link rel="stylesheet" href="/css/side-ads.css?v={{ asset_version }}">
-    <script src="/js/side-ads.js" defer></script>
+    <script src="/js/side-ads.js?v={{ asset_version }}" defer></script>
     {% endblock %}
 
     {# ---- Structured data (per-page override via {% block jsonld %}) ---- #}

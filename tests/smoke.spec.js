@@ -179,7 +179,7 @@ test.describe('Play-click aggregate beacon', () => {
 
 // =============================================================================
 // 2c. Advertising placement (issue #15).
-//     Ad-supported content pages use only labelled desktop side rails.
+//     Only game details add an inline banner.
 // =============================================================================
 test.describe('Advertising placement', () => {
     test('content pages use exactly two labelled rails on wide desktops', async ({ browser }) => {
@@ -193,12 +193,12 @@ test.describe('Advertising placement', () => {
             await expect(page.locator('.game-side-ad--right ins[data-ad-slot="3039205182"]')).toHaveCount(1);
             await expect(page.getByLabel('Left advertisement')).toBeVisible();
             await expect(page.getByLabel('Right advertisement')).toBeVisible();
-            await expect(page.locator('main ins.adsbygoogle')).toHaveCount(0);
+            await expect(page.locator('main ins.adsbygoogle')).toHaveCount(path.startsWith('/game/') ? 1 : 0);
         }
         await ctx.close();
     });
 
-    test('side rails are removed when the viewport becomes narrow', async ({ page }) => {
+    test('unfilled and out-of-range rails stay hidden', async ({ page }) => {
         await page.setViewportSize({ width: 1700, height: 900 });
         await page.route('https://pagead2.googlesyndication.com/**', route => route.abort());
         await page.goto(`/game/${GAME_SLUGS[0]}/`);
@@ -207,7 +207,9 @@ test.describe('Advertising placement', () => {
         await expect(page.locator('.game-side-ad--left')).toBeHidden();
         await expect(page.locator('.game-side-ad--right')).toBeVisible();
         await page.setViewportSize({ width: 1200, height: 900 });
-        await expect(page.locator('.game-side-ad')).toHaveCount(0);
+        await expect(page.locator('.game-side-ad:visible')).toHaveCount(1);
+        await page.setViewportSize({ width: 1023, height: 900 });
+        await expect(page.locator('.game-side-ad:visible')).toHaveCount(0);
     });
 
     test('AdSense script is NOT loaded on ad-free pages', async ({ page }) => {
@@ -219,12 +221,13 @@ test.describe('Advertising placement', () => {
         expect(reqs.some((u) => /adsbygoogle\.js/.test(u))).toBe(false);
     });
 
-    test('no inline, interstitial or sticky ad artifacts on game pages', async ({ page }) => {
+    test('one labelled inline banner and no interstitial or sticky ad artifacts on game pages', async ({ page }) => {
         await page.goto(`/game/${GAME_SLUGS[0]}/`);
         const html = await page.content();
         expect(html).not.toMatch(/class="[^"]*sticky[^"]*ad/i);
         expect(html).not.toMatch(/class="[^"]*interstitial/i);
-        await expect(page.locator('main ins.adsbygoogle')).toHaveCount(0);
+        await expect(page.locator('main ins.adsbygoogle')).toHaveCount(1);
+        await expect(page.locator('#game-inline-ad')).toHaveAccessibleName('Advertisement');
     });
 });
 
