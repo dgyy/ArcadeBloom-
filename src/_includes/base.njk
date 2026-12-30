@@ -50,7 +50,7 @@
        Content pages create two labelled rails only on wide desktops.
        Ad-free utility/legal pages override this block to empty. #}
     {% block adsense %}
-    <link rel="stylesheet" href="/css/side-ads.css">
+    <link rel="stylesheet" href="/css/side-ads.css?v={{ asset_version }}">
     <script src="/js/side-ads.js" defer></script>
     {% endblock %}
 
